@@ -913,6 +913,64 @@ Before adding another loop, ask:
 
 Prefer the simplest algorithm that meets the requirements. Do not remove a necessary nested loop just to make code look simpler; understand its cost, constrain input size, and measure performance when scale matters.
 
+
+#### Choosing between `for` and `while` loops
+
+Both loop forms repeat work, but they communicate different intent. Exact syntax varies by language; the pseudocode below describes the control flow rather than a particular language's grammar.
+
+**Use a `for` loop when the repetition is driven by a collection or a known range.** Examples include processing every record in a list, visiting each character in a string, or repeating a calculation a fixed number of times.
+
+~~~text
+for each score in scores:
+    calculate and report score
+~~~
+
+This is a good fit because the collection determines when iteration is complete. A `for` loop is also appropriate for a known count:
+
+~~~text
+for count from 1 through 5:
+    print count
+~~~
+
+A `for` loop can still fail logically:
+- An incorrect range boundary can skip the first or last item (an off-by-one error).
+- An empty collection means the body runs zero times; code must not assume at least one item exists.
+- Changing the collection while iterating can invalidate an iterator, skip items, or produce language-specific errors. Prefer a separate collection or a deliberate filtering operation.
+- Using an index incorrectly can read beyond the collection's valid bounds in languages that do not protect against it.
+
+**Use a `while` loop when repetition depends on a condition that is checked before each iteration.** This is useful when the number of repetitions is not known in advance, such as reading until end-of-file, waiting for a user to enter valid input, or processing work until a queue is empty.
+
+~~~text
+while user input is not valid:
+    ask user to enter a valid value
+    read user input
+~~~
+
+This is a good fit because the number of attempts depends on the user's responses. A `while` loop can fail logically:
+- If nothing inside the loop changes the condition, the loop may never end (an infinite loop).
+- If the condition is false at the start, the body runs zero times. Use a post-test loop only when the body must run at least once and the language provides an appropriate construct.
+- If the condition is updated at the wrong point, the program may stop too early or perform one extra iteration.
+- Waiting for an external event without a timeout, cancellation path, or other exit condition can cause a program to hang indefinitely.
+
+**Every loop needs a termination argument.** Before running it, identify what makes the loop stop. For a `for` loop, identify the finite range or collection. For a `while` loop, identify the condition and the state change or external event that can make that condition false. If you cannot explain how the loop terminates, do not assume it will.
+
+**Diagram: control flow for each loop form.** The diagram compares the repeated steps. Its alternative text summarizes both paths: a `for` loop obtains the next item and advances through a finite sequence; a `while` loop checks a condition, runs the body only when true, and depends on an update that eventually makes the condition false. A false test exits either loop.
+
+![Accessible flow diagram comparing for and while loops: the for path gets the next item, checks whether more items exist, runs the body, and advances automatically; the while path sets initial state, tests a condition, runs the body, updates state, and repeats. A false test exits both loops.](../images/for-vs-while-flow.svg)
+
+**Diagram: choosing a loop.** Start by asking whether the task processes a collection or a known count. If yes, choose `for`. If not, ask whether it repeats while a condition remains true. If yes, choose `while` and ensure the body updates state toward termination. If neither applies, consider whether a loop is needed at all. In every case, verify termination, empty-input behavior, and boundary conditions.
+
+![Accessible loop-selection flowchart: choose for when processing a known count or collection; otherwise choose while when repetition continues as long as a condition is true; if neither is needed, reconsider using a loop. Finally check termination, empty input, and boundaries.](../images/choose-for-or-while.svg)
+
+**Screen-reader text equivalent of the selection flowchart:**
+
+1. Describe the repeated task.
+2. If it processes each item in a collection or repeats a known number of times, choose a `for` loop.
+3. Otherwise, if it must continue while a condition is true, choose a `while` loop and make sure the loop body or an external event can change that condition.
+4. If neither description fits, reconsider whether repetition is needed.
+5. Before implementation is complete, verify that the loop terminates, handles empty input, and uses correct boundary conditions.
+
+
 **Recursion** occurs when a function calls itself, directly or indirectly. It is not the same thing as nested loops. Recursion can express tree traversal, divide-and-conquer, and self-similar problems clearly. It requires a correct **base case** and progress toward that case. Without them, recursion may never terminate. Deep recursion can exhaust the call stack and cause a stack overflow or recursion-depth failure. Some languages optimize certain tail calls, but many common runtimes do not guarantee this.
 
 Use recursion when it clarifies the problem and the language/runtime supports the expected depth. For straightforward repetition over a sequence, a loop is often easier to trace and uses less call-stack space. Do not use recursion merely because it seems more advanced.
