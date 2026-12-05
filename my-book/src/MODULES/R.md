@@ -1,5 +1,12 @@
 # R: Statistical Computing
 
+```admonish warning title="Syntax boundary warning — R"
+R uses `<-` commonly for assignment, `=` in many argument contexts, and `==` for comparison. It is case-sensitive, uses 1-based indexing, and vectorized operations can differ from scalar Boolean operators. Do not copy Python's `and`/`or` into vector conditions; use `&`/`|` for element-wise logic and `&&`/`||` for short-circuit scalar logic.
+
+If a copied example fails, first identify which parser owns the text: Markdown, shell, SQL, regex, HTML, CSS, or the embedded programming language. Then consult that syntax's own rules instead of changing punctuation by trial and error.
+```
+
+
 ## Purpose
 
 R is a programming language and environment designed for statistical computing, data analysis, and graphics. It is widely used in research, public health, economics, social science, government, and industry analytics. This module introduces R as a programming language for reproducible data work.
