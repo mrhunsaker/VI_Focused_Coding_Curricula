@@ -1,5 +1,12 @@
 # Markdown: Technical Documentation
 
+```admonish warning title="Syntax boundary warning — Markdown"
+Markdown is a markup language, not a programming language. Code fences only label syntax for display; they do not make code execute. Fence delimiters, indentation, escaping, and inline-code backticks are Markdown syntax, and nested fences may need a longer delimiter.
+
+If a copied example fails, first identify which parser owns the text: Markdown, shell, SQL, regex, HTML, CSS, or the embedded programming language. Then consult that syntax's own rules instead of changing punctuation by trial and error.
+```
+
+
 ## Purpose
 
 Markdown is a lightweight plain-text markup language used to write documentation, README files, technical notes, and web content. It is the default documentation format of GitHub, most package registries, static site generators, and developer communication tools. This module introduces Markdown as a practical documentation skill, with emphasis on writing documents that are both easy to maintain and easy to navigate with a screen reader.
