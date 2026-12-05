@@ -1,5 +1,12 @@
 # PowerShell Track: Windows 11 Terminal Skills
 
+```admonish warning title="Syntax boundary warning — PowerShell"
+PowerShell variables use `$Name`; assignment uses `=`, comparison commonly uses `-eq`/`-ne`, and environment variables use `$env:NAME`. Bash uses `$NAME`, `==` in test contexts, and Unix utilities. PowerShell's pipeline passes objects rather than Bash's usual text streams, so commands and quoting do not translate mechanically.
+
+If a copied example fails, first identify which parser owns the text: Markdown, shell, SQL, regex, HTML, CSS, or the embedded programming language. Then consult that syntax's own rules instead of changing punctuation by trial and error.
+```
+
+
 ## Scope
 
 This track uses PowerShell 7-compatible syntax and commands that are also available in the Windows PowerShell shipped with Windows 11 unless otherwise noted. PowerShell is a command shell and scripting language. The examples use native PowerShell commands rather than Command Prompt syntax.
