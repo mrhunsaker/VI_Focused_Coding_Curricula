@@ -1,5 +1,12 @@
 # Bash Track: macOS and Linux Terminal Skills
 
+```admonish warning title="Syntax boundary warning — Bash"
+Bash variable expansion uses `$name` or `${name}`; assignment has no spaces around `=`. Command substitution uses `$(...)`, and tests commonly use `[[ ... ]]` or `[ ... ]`. PowerShell uses different variable, quoting, and pipeline semantics. Do not copy `$env:NAME`, `-eq`, or PowerShell cmdlets into Bash.
+
+If a copied example fails, first identify which parser owns the text: Markdown, shell, SQL, regex, HTML, CSS, or the embedded programming language. Then consult that syntax's own rules instead of changing punctuation by trial and error.
+```
+
+
 ## Scope
 
 This track uses Bash syntax and common commands available on macOS and mainstream Linux distributions. macOS commonly opens zsh by default. Most commands in this track also work in zsh, but shell-specific behavior is identified where relevant. Linux distributions may package some utilities differently.
