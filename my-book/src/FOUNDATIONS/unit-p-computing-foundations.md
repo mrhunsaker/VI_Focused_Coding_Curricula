@@ -784,6 +784,235 @@ Read one of your programs from top to bottom using your normal screen-reader or 
 - [ ] I can document public behavior, assumptions, and important constraints.
 - [ ] I can review an earlier program and improve its readability without changing its behavior.
 
+
+---
+
+## Lesson P.8: Execution Models, Programming Paradigms, and Maintainable Control Flow
+
+### Learning Objectives
+
+- Explain compiled, interpreted, and hybrid execution models.
+- Compare their practical advantages and disadvantages.
+- Distinguish procedural, functional, and object-oriented programming (OOP).
+- Identify idiomatic styles in the language being studied.
+- Recognize unnecessary nested loops, recursion risks, and poor error-handling patterns.
+
+### Part 1: Compiled, interpreted, and hybrid execution
+
+A processor executes machine instructions. Most source code is written in a higher-level language, so a compiler, interpreter, or runtime must translate or execute it.
+
+**Ahead-of-time compiled programs** are translated before execution. A common native workflow is edit source, compile, resolve build errors, then run the executable. C, C++, and Rust commonly use this model; Go commonly builds native executables. Swift, Java, and C# also compile source before execution, but their outputs and runtime models differ.
+
+**Interpreted or runtime-executed programs** are run by an interpreter or language runtime, often without a separate native executable being produced as a visible build step. Python, Ruby, Lua, and many JavaScript workflows are commonly used this way. This does not mean the implementation never compiles: runtimes may translate source into bytecode or machine code internally.
+
+**Hybrid and virtual-machine workflows** compile source into bytecode or an intermediate representation, then execute it in a managed runtime or virtual machine. Java commonly targets JVM bytecode; C# commonly targets .NET intermediate language. Modern JavaScript engines parse and compile code internally, often using just-in-time compilation. These categories overlap; compiled and interpreted are not perfect opposites.
+
+**Advantages of compiling before running**
+- Many syntax, type, and other detectable errors can be reported before the program starts.
+- Native output can provide strong runtime performance and predictable deployment.
+- A distributable executable may not require the recipient to install the source-language interpreter.
+- The build provides a repeatable place to link dependencies and enforce compiler settings.
+
+**Disadvantages**
+- The edit-build-run cycle adds a step and can slow experimentation.
+- Compiler and linker diagnostics can be verbose and unfamiliar.
+- Build configuration, compiler versions, dependencies, and target platforms add complexity.
+- A successful build does not prove correct behavior; runtime defects remain possible.
+
+**Advantages of interpreted or runtime-based execution**
+- The edit-run cycle is often convenient for exploration, scripting, and interactive work.
+- Interactive shells and notebooks support experimentation.
+- Programs can run on systems with a compatible runtime and dependencies.
+- Dynamic workflows can make it easy to inspect and manipulate data.
+
+**Disadvantages**
+- Some errors appear only when the affected code path executes.
+- Runtime startup or interpretation can add overhead, although modern runtimes optimize heavily.
+- Deployment requires a compatible runtime and dependencies unless packaged with the application.
+- Dynamic behavior can make some defects harder for static tools to detect in advance.
+
+**Practical rule:** learn the workflow of the language and project. Do not infer everything from a language's label. Implementations can use several execution strategies, and a language's runtime may compile internally.
+
+### Part 2: Procedural, functional, and object-oriented programming
+
+Programming paradigms are ways to organize solutions, not mutually exclusive language categories. Most languages in this curriculum support multiple styles.
+
+**Procedural programming** organizes a program around procedures or functions and the sequence of steps that operate on data. Procedures may update variables or other state.
+
+Advantages:
+- Execution order is often explicit and easy to trace.
+- It works well for small utilities, scripts, algorithms, and systems tasks.
+- It maps naturally to functions and data structures.
+- It can be direct and efficient when state changes are controlled.
+
+Disadvantages:
+- Shared mutable state makes it difficult to identify which operation changed a value.
+- Large procedures accumulate unrelated responsibilities and become hard to test.
+- As projects grow, data and the operations that maintain its invariants can become scattered.
+
+**Functional programming** emphasizes expressions, functions, and transformations of values. A functional style generally prefers pure functions (same inputs produce the same outputs without observable side effects), immutable data, and composition of small operations. Languages vary in how strongly they enforce these ideas.
+
+Advantages:
+- Pure functions are easier to test, reason about, and reuse.
+- Immutability reduces bugs caused by unexpected state changes.
+- Small transformations compose into clear data-processing pipelines.
+- Reduced shared mutable state can simplify concurrent programming.
+
+Disadvantages:
+- Highly abstract functional code can be unfamiliar and harder to trace step by step.
+- Excessive chaining or clever composition can obscure control flow.
+- Real programs still need input/output and other side effects; those effects must be managed.
+- Some languages make immutable data or functional abstractions verbose or less idiomatic for a task.
+
+**Object-oriented programming (OOP)** organizes code around objects that combine data (state) with operations (methods). Classes are one common way to define object structure and behavior. OOP often uses encapsulation, composition, interfaces, and sometimes inheritance.
+
+Advantages:
+- Encapsulation can protect an object's state and enforce invariants.
+- Objects can model entities with identity, state, and behavior.
+- Interfaces and composition can define replaceable components.
+- It can organize large systems when responsibilities and boundaries are well chosen.
+
+Disadvantages:
+- Deep inheritance hierarchies create coupling and make behavior difficult to trace.
+- Elaborate class structures add indirection and boilerplate to simple problems.
+- Mutable object state creates hidden dependencies and hard-to-reproduce defects.
+- Modeling every concept as a class can be less clear than simple functions and data structures.
+
+#### Idiomatic defaults by language
+
+Current mainstream practice is multi-paradigm: developers combine functions, data structures, objects, interfaces, and immutable transformations. These are practical defaults, not rigid rules:
+
+- **C:** procedural and data-oriented design are the norm. Use functions, structs, and explicit lifetime/ownership conventions; avoid imitating class-based OOP without a clear reason.
+- **C++:** multi-paradigm. Modern C++ combines value types, RAII, templates, algorithms, generic programming, and selective OOP. Prefer composition and standard-library algorithms over deep inheritance.
+- **C#:** OOP is common for application architecture, alongside interfaces, records, LINQ, and lambdas. Use functional transformations when they clarify data processing; avoid unnecessary class hierarchies.
+- **Go:** procedural and composition-oriented design is typical. Use small functions, structs, and interfaces at useful boundaries. Go has no class inheritance; prefer explicit composition.
+- **Java:** class- and interface-based OOP remains widespread, alongside lambdas, streams, records, and functional interfaces. Use objects for domain behavior and boundaries, and pure functions or streams for transformations.
+- **JavaScript:** multi-paradigm. Functions, closures, modules, array methods, and asynchronous composition are common; classes are useful in some designs. Choose the simplest idiom for the codebase.
+- **TypeScript:** supports JavaScript styles plus static types, interfaces, and classes. Use types for explicit data contracts; functional composition and OOP are both common. Prefer composition over deep inheritance.
+- **Julia:** multi-paradigm, with multiple dispatch and generic functions central to idiomatic design. Prefer functions and well-designed types with multiple dispatch rather than assuming class-based OOP.
+- **Kotlin:** OOP and functional programming are both idiomatic. Classes, interfaces, data classes, higher-order functions, and immutable values are common. Prefer composition and immutable data where practical.
+- **Lua:** procedural and table-based composition are common. Metatables can support object-like patterns, but class hierarchies are not required. Follow the host project's conventions.
+- **Python:** multi-paradigm. Functions, modules, collections, comprehensions, and simple data classes are common. Use classes for meaningful state or behavior; do not create a class for every function or record.
+- **Rust:** emphasizes ownership, borrowing, enums, structs, and traits. Iterators, pattern matching, and pure transformations are common. Polymorphism uses traits rather than conventional class inheritance.
+- **Swift:** often emphasizes value types, structs, enums, protocols, and protocol-oriented composition. Classes remain useful when reference semantics or framework APIs require them.
+
+A useful design sequence is to start with a clear function and suitable data structure; introduce a type or object when it creates a meaningful boundary; use interfaces, traits, protocols, or composition when interchangeable implementations are genuinely needed. Refactor when the design becomes hard to understand, not merely to demonstrate a paradigm.
+
+### Part 3: Nested loops and recursion
+
+A loop inside another loop is a **nested loop**. A third loop inside that one adds another level. Nested loops are not automatically wrong: comparing pairs, processing a grid, or checking a small fixed set of combinations may require them. The problem is adding levels without understanding their cost or considering a clearer algorithm.
+
+If an outer loop processes 1,000 records and an inner loop scans another 1,000 records for each one, the inner work may run about one million times. If a third loop also scales to 1,000 items, the work can approach one billion operations. This illustrates quadratic growth, O(n²), versus cubic growth, O(n³).
+
+Before adding another loop, ask:
+1. Must every item be examined, or can a dictionary, map, set, index, or database query answer the question?
+2. Can the data be sorted once and processed in a single pass?
+3. Is the same calculation or search being repeated unnecessarily?
+4. How does the input size grow? A nested loop harmless for ten items may be unusable for a million.
+5. Can the algorithm be described and tested with a small example first?
+
+Prefer the simplest algorithm that meets the requirements. Do not remove a necessary nested loop just to make code look simpler; understand its cost, constrain input size, and measure performance when scale matters.
+
+**Recursion** occurs when a function calls itself, directly or indirectly. It is not the same thing as nested loops. Recursion can express tree traversal, divide-and-conquer, and self-similar problems clearly. It requires a correct **base case** and progress toward that case. Without them, recursion may never terminate. Deep recursion can exhaust the call stack and cause a stack overflow or recursion-depth failure. Some languages optimize certain tail calls, but many common runtimes do not guarantee this.
+
+Use recursion when it clarifies the problem and the language/runtime supports the expected depth. For straightforward repetition over a sequence, a loop is often easier to trace and uses less call-stack space. Do not use recursion merely because it seems more advanced.
+
+~~~text
+# Pseudocode: repeated scanning can be expensive
+for each student in students:
+    for each score_record in all_score_records:
+        if score_record belongs to student:
+            process score_record
+
+# Alternative idea:
+# Build a lookup indexed by student once, then retrieve each student's records.
+~~~
+
+The second approach may reduce repeated searching. The appropriate data structure depends on the task, but avoid repeating a full search when one organized lookup can do the work.
+
+### Part 4: Error handling is not logging
+
+**Error handling** is what a program does when an operation fails or input is invalid. It may validate data, retry a transient operation, return an error result, raise or catch an exception, choose a safe fallback, or stop while preserving data integrity.
+
+**Logging** records diagnostic information about what happened. Logs help developers and operators investigate failures and identify patterns. Logging does not recover from an error, make invalid input valid, or tell the caller what happened.
+
+These practices complement each other. Choose an approach based on whether the condition is expected, recoverable, or exceptional.
+
+- **Validate expected input at the boundary.** If a user must enter a whole number from 0 to 100, validate it and explain how to correct it. Do not use exceptions as the normal control flow for every expected validation outcome.
+- **Use the language's normal error mechanism.** Some languages and APIs return error values or result types; others use exceptions for exceptional failures. Follow established conventions. Go commonly checks returned errors; Rust uses Result and Option; Java, C#, Python, JavaScript, Kotlin, and Swift use exceptions in many APIs.
+- **Catch only when useful action is possible.** A handler should recover, add meaningful context and rethrow, translate the error at an API boundary, or terminate safely. Catching everything and continuing can hide corruption.
+- **Do not replace handling with logging.** Logging that a file read failed and then continuing as though the file was read successfully is a defect.
+- **Do not replace logging with handling.** Returning an error may be correct, but a production service may also need diagnostic logs at an appropriate boundary. Logging the same error at every layer creates duplicate noise.
+- **Preserve context.** Include the operation, relevant non-sensitive identifiers, and cause. Never log passwords, authentication tokens, private student information, or other secrets.
+- **Choose an explicit failure policy.** Decide whether to retry, ask for corrected input, skip a known-invalid record, roll back a partial change, report failure, or stop. Do not silently discard errors.
+
+#### A common anti-pattern
+
+~~~text
+try:
+    read important data
+catch any error:
+    log "Something went wrong"
+continue as if data was read
+~~~
+
+This hides the failure and lets later code operate on missing or invalid data. A better design handles the failure explicitly:
+
+~~~text
+result = read important data
+
+if result indicates failure:
+    report a useful message to the caller
+    record diagnostic details at the appropriate boundary
+    stop this operation or use a documented safe recovery path
+else:
+    process the data
+~~~
+
+This pseudocode is conceptual, not executable syntax. Each language expresses result values, exceptions, and logging differently.
+
+**Avoid blanket try/catch patterns.** A broad catch around an entire program is not a substitute for deliberate error handling. Catch narrowly when recovery is possible, let failures that cannot be handled locally propagate to a responsible boundary, and ensure the program reports failure honestly. Do not avoid exceptions when the language's APIs use them appropriately. Logging and exception handling solve different problems.
+
+### Common Mistakes
+
+- Assuming every compiled language creates a native executable, or interpreted languages never compile internally.
+- Treating a successful build as proof that the program is correct.
+- Assuming one paradigm is best for every language and task.
+- Creating classes and inheritance hierarchies where simple functions and records are clearer.
+- Nesting loops without estimating how work grows with input size.
+- Replacing an efficient lookup with repeated full scans.
+- Writing recursive functions without a base case or progress toward it.
+- Using recursion for simple repetition when a loop is clearer and safer.
+- Catching every exception, logging a generic message, and continuing with invalid state.
+- Treating a log message as a recovery strategy or logging sensitive information.
+- Logging the same failure at every layer.
+
+### Activities
+
+1. **Execution model comparison.** Choose two languages with different common workflows. Trace the steps from source file to running program. Identify when syntax or type errors are reported and what tool starts the program.
+2. **Paradigm selection.** Describe a student-score application. Explain which parts are procedural, which could use pure functions, and whether a class or structured record adds value. Justify the design.
+3. **Complexity estimate.** For input sizes 10, 100, and 1,000, estimate inner-loop executions for one, two, and three loops where each visits every item. Explain why cubic growth becomes expensive.
+4. **Find a better lookup.** Describe a task that repeatedly searches for a matching record. Propose a map, dictionary, set, sorted index, or other structure to avoid repeated full scans.
+5. **Recursion trace.** Write pseudocode for a function that counts down to zero. Identify its base case and explain what happens if it is removed.
+6. **Error-handling decision.** For invalid user input, a missing optional file, a failed required database connection, and a temporary network timeout, state which validation, error result, retry, exception handling, logging, or termination behavior is appropriate.
+7. **Review a catch-all.** Rewrite a pseudocode example that catches every error and continues so that the caller receives an honest result and useful diagnostics are recorded at the right boundary.
+
+### Accessibility Practice
+
+Read a nested-loop example aloud and identify the outermost loop, the number of inner executions, and what each loop index represents. Give recursive calls distinct spoken descriptions so that changing arguments and the stopping condition are clear. Distinguish user-facing messages from diagnostic details intended for maintainers, and ensure neither exposes sensitive information.
+
+### Skills Checklist
+
+- [ ] I can describe ahead-of-time compilation, interpretation, and hybrid execution.
+- [ ] I can explain advantages and disadvantages of each workflow.
+- [ ] I can distinguish procedural, functional, and object-oriented programming.
+- [ ] I can identify idiomatic styles in my language.
+- [ ] I can estimate nested-loop cost and recognize when a better data structure is needed.
+- [ ] I can explain recursion, its base case, and stack-depth risks.
+- [ ] I can distinguish error handling from logging and choose an explicit failure policy.
+- [ ] I can explain why broad catch-and-continue patterns are dangerous.
+
+
 ## Unit P Glossary (Quick Reference)
 
 - **Algorithm:** an ordered, finite set of clear steps that solves a problem.
