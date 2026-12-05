@@ -1,5 +1,14 @@
 # Unit 3: Control Flow — Decisions, Lists, and Strings
 
+```admonish warning title="Syntax transfer warning — JAVASCRIPT"
+JavaScript uses `{}` blocks and `&&`/`||`/`!`, not Python's logical words. `=` assigns; `===` is strict equality. Use `let`/`const`.
+
+**Lesson-specific checkpoint:** Control flow: verify conditional keywords, Boolean operators, delimiters, and punctuation; `elif`/`else if`, `and`/`&&`, and braces/indentation differ.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 This unit follows the Python sequence of Boolean reasoning, chained conditionals, arrays, iteration, and string operations. Use the shared grade thresholds and score list throughout.
 

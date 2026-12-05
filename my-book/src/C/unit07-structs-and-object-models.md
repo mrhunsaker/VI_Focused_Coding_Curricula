@@ -1,5 +1,14 @@
 # Unit 7: Structs and Object Models
 
+```admonish warning title="Syntax transfer warning — C"
+C uses braces and semicolons. Assignment is `=`, comparison is `==`; logical operators are `&&` and `||`, not Python's `and`/`or`. Use `else if`, not `elif`.
+
+**Lesson-specific checkpoint:** Types and objects: verify class/struct syntax, constructors, member access, visibility, and `this`/`self` conventions.
+
+When an example fails, identify the language first. Then check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Use structs and functions to organize related data and behavior. C does not provide class methods or built-in inheritance; use composition and explicit interfaces, and document pointer ownership and object lifetime.

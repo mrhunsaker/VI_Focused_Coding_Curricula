@@ -1,5 +1,14 @@
 # Unit 3: Control Flow — Decisions and Loops
 
+```admonish warning title="Syntax transfer warning — LUA"
+Lua blocks use `then` and `end`; inequality is `~=`, concatenation is `..`, and logical operators are `and`/`or`/`not`. Sequence indices begin at 1.
+
+**Lesson-specific checkpoint:** Control flow: verify conditional keywords, Boolean operators, delimiters, and punctuation; `elif`/`else if`, `and`/`&&`, and braces/indentation differ.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Make decisions with `if`/`elseif`, classify the shared scores with the shared grade thresholds, and learn tables as lists, loops, and strings.

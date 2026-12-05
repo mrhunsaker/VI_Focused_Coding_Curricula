@@ -1,5 +1,14 @@
 # Unit 10: Project-Based Learning — Text-Based Applications
 
+```admonish warning title="Syntax transfer warning — KOTLIN"
+Kotlin uses `val`/`var`, braces, and `&&`/`||`/`!`. `==` checks structural equality; `===` checks identity. Handle nullable values.
+
+**Lesson-specific checkpoint:** Project work: verify imports, package names, entry points, and build commands before reusing snippets.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Plan a text project, build the shared text adventure in two parts, build the command-line to-do manager, and refine input validation.

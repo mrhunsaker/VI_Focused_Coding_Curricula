@@ -1,5 +1,14 @@
 # Unit 10: Applied Projects
 
+```admonish warning title="Syntax transfer warning — C"
+C uses braces and semicolons. Assignment is `=`, comparison is `==`; logical operators are `&&` and `||`, not Python's `and`/`or`. Use `else if`, not `elif`.
+
+**Lesson-specific checkpoint:** Project work: verify imports, package/module names, entry points, and build commands before reusing snippets.
+
+When an example fails, identify the language first. Then check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Apply C data structures, control flow, input validation, and state transitions to a text adventure and a command-line to-do manager. Prioritize explicit feedback, keyboard navigation, and safe handling of fixed-capacity data.

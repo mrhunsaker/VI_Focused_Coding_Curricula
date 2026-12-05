@@ -1,5 +1,14 @@
 # Unit 7: Object-Oriented Programming
 
+```admonish warning title="Syntax transfer warning — SWIFT"
+Swift uses `let`/`var`, braces, and `&&`/`||`/`!`. `?` marks an optional type. `==` tests value equality; `===` tests class identity.
+
+**Lesson-specific checkpoint:** Types and objects: verify class/struct syntax, constructors, member access, visibility, and receiver conventions.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Swift models data with structs, classes, enums, and protocols. Structs and enums have value semantics; classes have reference semantics. Protocols specify behavior, and composition models relationships without relying on inheritance.

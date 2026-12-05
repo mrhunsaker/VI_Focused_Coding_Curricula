@@ -1,5 +1,14 @@
 # Unit 11: Capstone Project — Accessible Personal Data Manager
 
+```admonish warning title="Syntax transfer warning — PYTHON"
+Python uses a colon and indentation for blocks. Logical operators are `and`/`or`/`not`; `&&`/`||`/`!` are syntax errors. Use `elif`, not `else if`.
+
+**Lesson-specific checkpoint:** Capstone: validate module boundaries, types/interfaces, formats, and build commands.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Students develop a fully functional personal data manager that is built to work with a screen reader and keyboard. The program keeps a list of structured records, lets the user add, view, search, change, complete, and delete them, and saves them to a JSON file. The Python track builds it as a small local web application with NiceGUI. The other language tracks build a text-based version with the same records, rules, and tests.

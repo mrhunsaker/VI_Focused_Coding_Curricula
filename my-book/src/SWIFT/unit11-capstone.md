@@ -1,5 +1,14 @@
 # Unit 11: Capstone
 
+```admonish warning title="Syntax transfer warning — SWIFT"
+Swift uses `let`/`var`, braces, and `&&`/`||`/`!`. `?` marks an optional type. `==` tests value equality; `===` tests class identity.
+
+**Lesson-specific checkpoint:** Capstone: validate module boundaries, types/interfaces, formats, and build commands.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 The capstone is a personal-record manager with stable identifiers, validated create/read/update/delete operations, and Codable persistence. Separate the data model, validation, storage, and command-line interface; verify save/reload and document limitations.

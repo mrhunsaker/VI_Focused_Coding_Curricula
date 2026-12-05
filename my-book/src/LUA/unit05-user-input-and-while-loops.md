@@ -1,5 +1,14 @@
 # Unit 5: User Input and while Loops
 
+```admonish warning title="Syntax transfer warning — LUA"
+Lua blocks use `then` and `end`; inequality is `~=`, concatenation is `..`, and logical operators are `and`/`or`/`not`. Sequence indices begin at 1.
+
+**Lesson-specific checkpoint:** Input and iteration: distinguish text input from numeric parsing; check inclusive/exclusive range boundaries.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Read and validate input, write sentinel and flag loops, skip entries without a `continue` keyword, and prevent endless loops.

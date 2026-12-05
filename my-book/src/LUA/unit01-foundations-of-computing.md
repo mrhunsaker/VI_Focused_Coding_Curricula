@@ -1,5 +1,14 @@
 # Unit 1: Foundations of Computing
 
+```admonish warning title="Syntax transfer warning — LUA"
+Lua blocks use `then` and `end`; inequality is `~=`, concatenation is `..`, and logical operators are `and`/`or`/`not`. Sequence indices begin at 1.
+
+**Lesson-specific checkpoint:** Foundations: distinguish declaration, initialization, assignment, and comparison; similar-looking operators are not portable.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Turn a written algorithm into Lua, run a first program, and learn variables, values, and Lua's dynamic types. The shared student profile appears here for the first time.

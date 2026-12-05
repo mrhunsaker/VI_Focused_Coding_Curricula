@@ -1,5 +1,14 @@
 # Unit 6: Functions
 
+```admonish warning title="Syntax transfer warning — JAVASCRIPT"
+JavaScript uses `{}` blocks and `&&`/`||`/`!`, not Python's logical words. `=` assigns; `===` is strict equality. Use `let`/`const`.
+
+**Lesson-specific checkpoint:** Functions: check parameter/return type placement, parentheses, and explicit `return` requirements.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 Functions support decomposition, reuse, and testing. JavaScript supports declarations, expressions, arrow functions, default parameters, rest parameters, and closures. Unlike Python, JavaScript does not support Python-style keyword arguments; use an options object when named configuration is useful.
 

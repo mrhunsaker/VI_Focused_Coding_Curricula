@@ -1,5 +1,14 @@
 # Unit 5: Input and Iteration
 
+```admonish warning title="Syntax transfer warning — CSHARP"
+C# uses braces, semicolons, and `&&`/`||`/`!`, not Python's logical words. Use `Console.WriteLine`; capitalization matters.
+
+**Lesson-specific checkpoint:** Input and iteration: distinguish text input from numeric parsing; check inclusive/exclusive range boundaries.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit covers input validation, sentinel loops, while loops, flags, break/continue, infinite-loop prevention. Follow the same problem progression as Python so that the main comparison is language syntax and semantics. Use the worked examples as starting points, then complete the activities independently.

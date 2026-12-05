@@ -1,5 +1,14 @@
 # Unit 5: Input and Iteration
 
+```admonish warning title="Syntax transfer warning — JULIA"
+Julia closes blocks with `end`; `elseif` is one word. Use `&&`/`||` for scalar logic. Arrays are 1-indexed.
+
+**Lesson-specific checkpoint:** Input and iteration: distinguish text input from numeric parsing; check inclusive/exclusive range boundaries.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit covers input validation, sentinel loops, while loops, flags, break/continue, infinite-loop prevention. Follow the same problem progression as Python so that the main comparison is language syntax and semantics. Use the worked examples as starting points, then complete the activities independently.

@@ -1,5 +1,14 @@
 # Unit 7: Object-Oriented Programming
 
+```admonish warning title="Syntax transfer warning — CPP"
+C++ uses braces and semicolons. `std::cout << value;` is not C's `printf(...)` or Java's `System.out.println(...)`; include headers and qualify standard-library names.
+
+**Lesson-specific checkpoint:** Types and objects: verify class/struct syntax, constructors, member access, visibility, and `this`/`self` conventions.
+
+When an example fails, identify the language first. Then check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit covers types/classes, instances, fields, methods, inheritance or interfaces, composition. Follow the same problem progression as Python so that the main comparison is language syntax and semantics. Use the worked examples as starting points, then complete the activities independently.

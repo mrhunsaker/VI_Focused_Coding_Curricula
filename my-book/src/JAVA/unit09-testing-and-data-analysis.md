@@ -1,5 +1,14 @@
 # Unit 9: Testing and Data Analysis
 
+```admonish warning title="Syntax transfer warning — JAVA"
+Java uses braces, semicolons, `&&`/`||`/`!`, and `else if`. `String` is capitalized. Use `.equals` for String content; `==` compares references.
+
+**Lesson-specific checkpoint:** Testing: confirm assertion names, discovery conventions, annotations, and runner commands.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit develops testing and data analysis through the same shared problem contexts and assessment expectations used across the general-purpose language tracks, expressed with Java 25 syntax, APIs, and static typing.

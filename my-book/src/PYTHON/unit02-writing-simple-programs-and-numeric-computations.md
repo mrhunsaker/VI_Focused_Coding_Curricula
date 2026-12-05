@@ -1,5 +1,14 @@
 # Unit 2: Writing Simple Programs and Numeric Computations
 
+```admonish warning title="Syntax transfer warning — PYTHON"
+Python uses a colon and indentation for blocks. Logical operators are `and`/`or`/`not`; `&&`/`||`/`!` are syntax errors. Use `elif`, not `else if`.
+
+**Lesson-specific checkpoint:** Numeric work: check integer/floating division, conversion, literal types, and precedence.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 **Compatibility:** All code examples in this curriculum target Python 3.12 and newer. The course avoids syntax and APIs introduced after Python 3.12.

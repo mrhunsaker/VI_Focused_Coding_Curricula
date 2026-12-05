@@ -1,5 +1,14 @@
 # Unit 3: Control Flow — Decisions and Loops
 
+```admonish warning title="Syntax transfer warning — KOTLIN"
+Kotlin uses `val`/`var`, braces, and `&&`/`||`/`!`. `==` checks structural equality; `===` checks identity. Handle nullable values.
+
+**Lesson-specific checkpoint:** Control flow: verify conditional keywords, Boolean operators, delimiters, and punctuation; `elif`/`else if`, `and`/`&&`, and braces/indentation differ.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Make decisions, classify the shared scores with the shared grade thresholds, and learn collections, loops, and strings.

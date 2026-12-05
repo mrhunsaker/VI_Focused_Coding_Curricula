@@ -1,5 +1,14 @@
 # Unit 2: Numeric Computations
 
+```admonish warning title="Syntax transfer warning — RUST"
+Rust uses `let`/`let mut`. Most statements end in `;`, but a final expression without it returns a value. Match arms use `=>`; return types use `->`.
+
+**Lesson-specific checkpoint:** Numeric work: check integer/floating division, conversion, literal types, and precedence.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 This unit develops numeric computations through Rust's type system and standard library. Prerequisites: prior units, a working Cargo project, and the ability to read compiler diagnostics. Preserve shared course datasets and test boundary conditions explicitly.
 

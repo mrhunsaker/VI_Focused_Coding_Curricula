@@ -1,5 +1,14 @@
 # Unit 7: Classes and Object-Oriented Programming
 
+```admonish warning title="Syntax transfer warning — KOTLIN"
+Kotlin uses `val`/`var`, braces, and `&&`/`||`/`!`. `==` checks structural equality; `===` checks identity. Handle nullable values.
+
+**Lesson-specific checkpoint:** Types and objects: verify class/struct syntax, constructors, member access, visibility, and receiver conventions.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Model the shared inventory item as an object: constructors, methods, inheritance, and composition.

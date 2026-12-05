@@ -1,5 +1,14 @@
 # Unit 5: Input and Iteration
 
+```admonish warning title="Syntax transfer warning — SWIFT"
+Swift uses `let`/`var`, braces, and `&&`/`||`/`!`. `?` marks an optional type. `==` tests value equality; `===` tests class identity.
+
+**Lesson-specific checkpoint:** Input and iteration: distinguish text input from numeric parsing; check inclusive/exclusive range boundaries.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Console input arrives as an optional string. Convert and validate it before use. `while`, `break`, and `continue` control repetition; a loop must make progress or reach an exit condition.

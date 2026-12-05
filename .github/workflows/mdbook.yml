@@ -30,6 +30,9 @@ jobs:
         with:
           mdbook-version: latest
 
+      - name: Install mdbook-admonish
+        run: cargo install mdbook-admonish --locked
+
       - name: Build the book
         working-directory: my-book
         run: |

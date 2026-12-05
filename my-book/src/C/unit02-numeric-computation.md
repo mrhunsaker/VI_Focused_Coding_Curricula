@@ -1,5 +1,14 @@
 # Unit 2: Numeric Computation
 
+```admonish warning title="Syntax transfer warning — C"
+C uses braces and semicolons. Assignment is `=`, comparison is `==`; logical operators are `&&` and `||`, not Python's `and` and `or`. Use `else if`, not `elif`.
+
+**Lesson-specific checkpoint:** Numeric work: check integer versus floating-point division, conversion, literal types, and operator precedence.
+
+When an example fails, identify the language first. Then check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Use C expressions, numeric types, input/output, conversions, and the math library to solve the shared calculator and measurement problems. Focus on operator precedence, integer versus floating-point arithmetic, validated input, and predictable formatting.

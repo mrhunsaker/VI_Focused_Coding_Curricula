@@ -1,5 +1,14 @@
 # Unit 1: Foundations of Computing
 
+```admonish warning title="Syntax transfer warning — CPP"
+C++ uses braces and semicolons. `std::cout << value;` is not C's `printf(...)` or Java's `System.out.println(...)`. Include required headers and qualify standard-library names with `std::`.
+
+**Lesson-specific checkpoint:** Foundations: distinguish declaration, initialization, assignment, and comparison; similar-looking operators are not portable.
+
+When an example fails, identify the language first. Then check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit covers computer science, hardware/software, algorithms, first program, variables, primitive types. Follow the same problem progression as Python so that the main comparison is language syntax and semantics. Use the worked examples as starting points, then complete the activities independently.

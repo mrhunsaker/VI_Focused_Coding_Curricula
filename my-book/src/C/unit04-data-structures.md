@@ -1,5 +1,14 @@
 # Unit 4: Data Structures
 
+```admonish warning title="Syntax transfer warning — C"
+C uses braces and semicolons. Assignment is `=`, comparison is `==`; logical operators are `&&` and `||`, not Python's `and` and `or`. Use `else if`, not `elif`.
+
+**Lesson-specific checkpoint:** Data structures: check indexing origin, collection literal syntax, mutability, and length/count conventions.
+
+When an example fails, identify the language first. Then check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Represent collections and records using C arrays, structs, pointers, and standard-library algorithms. Compare these explicit data structures with Python lists, tuples, and dictionaries, and document capacity and ownership.

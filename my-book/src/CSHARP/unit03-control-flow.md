@@ -1,5 +1,14 @@
 # Unit 3: Control Flow
 
+```admonish warning title="Syntax transfer warning — CSHARP"
+C# uses braces, semicolons, and `&&`/`||`/`!`, not Python's logical words. Use `Console.WriteLine`; capitalization matters.
+
+**Lesson-specific checkpoint:** Control flow: verify conditional keywords, Boolean operators, delimiters, and punctuation; `elif`/`else if`, `and`/`&&`, and braces/indentation differ.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit covers Boolean expressions, conditionals, lists or arrays, iteration, string operations. Follow the same problem progression as Python so that the main comparison is language syntax and semantics. Use the worked examples as starting points, then complete the activities independently.

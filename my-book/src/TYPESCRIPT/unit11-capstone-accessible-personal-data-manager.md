@@ -1,5 +1,14 @@
 # Unit 11: Capstone — Accessible Personal Data Manager
 
+```admonish warning title="Syntax transfer warning — TYPESCRIPT"
+TypeScript uses JavaScript runtime syntax: braces, `&&`/`||`/`!`, and `===`. Type annotations use `:`; assignment uses `=`. Types are erased at runtime.
+
+**Lesson-specific checkpoint:** Capstone: validate module boundaries, types/interfaces, formats, and build commands.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Integrate typed records, terminal interaction, persistence, CRUD, testing, and accessibility. The TypeScript adaptation preserves the shared Python curriculum's learning objectives, datasets, expected results, and assessment criteria while teaching TypeScript's compile-time type system and JavaScript runtime behavior.

@@ -1,5 +1,14 @@
 # Unit 0: Accessible Development Environment
 
+```admonish warning title="Syntax transfer warning — KOTLIN"
+Kotlin uses `val`/`var`, braces, and `&&`/`||`/`!`. `==` checks structural equality; `===` checks identity. Handle nullable values.
+
+**Lesson-specific checkpoint:** Toolchain: verify compiler/interpreter, extension, and run command.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Set up the language toolchain, a project folder, and a keyboard-first editor workflow that can be read with speech or braille, and learn how projects and dependencies are organized.

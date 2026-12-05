@@ -1,5 +1,14 @@
 # Unit 0: Accessible Environment and Toolchain
 
+```admonish warning title="Syntax transfer warning — CPP"
+C++ uses braces and semicolons. `std::cout << value;` is not C's `printf(...)` or Java's `System.out.println(...)`. Include required headers and qualify standard-library names with `std::`.
+
+**Lesson-specific checkpoint:** Toolchain: verify the compiler/interpreter, file extension, and run command belong to this language.
+
+When an example fails, identify the language first. Then check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Course overview
 
 **Before you start:** complete [Unit P: Computing Foundations Primer](../FOUNDATIONS/unit-p-computing-foundations.md). It explains the language-neutral vocabulary and concepts used in every language track, using non-visual examples.

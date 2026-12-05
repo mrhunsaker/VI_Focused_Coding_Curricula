@@ -1,5 +1,14 @@
 # Unit 8: Files and Exceptions
 
+```admonish warning title="Syntax transfer warning — KOTLIN"
+Kotlin uses `val`/`var`, braces, and `&&`/`||`/`!`. `==` checks structural equality; `===` checks identity. Handle nullable values.
+
+**Lesson-specific checkpoint:** Files and errors: check path escaping, modes, resource closing, and exception/result handling.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Read and write files, handle errors, release resources reliably, and store records as JSON.

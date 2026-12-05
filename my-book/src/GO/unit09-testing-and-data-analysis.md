@@ -1,5 +1,14 @@
 # Unit 9: Testing and Data Analysis
 
+```admonish warning title="Syntax transfer warning — GO"
+Go requires braces on the control line. `:=` declares; `=` assigns. Use `else if`, `&&`, `||`, and `!`; omit parentheses around `if` conditions.
+
+**Lesson-specific checkpoint:** Testing: confirm assertion names, discovery conventions, annotations, and runner commands.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Write tests with expected results, test random code by its properties, analyze the shared text sample, and read the shared CSV file.

@@ -10,6 +10,10 @@ build-dir = "docs"
 create-missing = false
 use-default-preprocessors = true
 
+[preprocessor.admonish]
+command = "mdbook-admonish"
+assets_version = "3.1.0"
+
 [output.html]
 default-theme = "Rust"
 preferred-dark-theme = "Navy"

@@ -1,5 +1,14 @@
 # Unit 9: Testing and Data Analysis
 
+```admonish warning title="Syntax transfer warning — TYPESCRIPT"
+TypeScript uses JavaScript runtime syntax: braces, `&&`/`||`/`!`, and `===`. Type annotations use `:`; assignment uses `=`. Types are erased at runtime.
+
+**Lesson-specific checkpoint:** Testing: confirm assertion names, discovery conventions, annotations, and runner commands.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Test functions and classes, generate random values, analyze text, and parse CSV. The TypeScript adaptation preserves the shared Python curriculum's learning objectives, datasets, expected results, and assessment criteria while teaching TypeScript's compile-time type system and JavaScript runtime behavior.

@@ -1,5 +1,14 @@
 # Unit 11: Capstone — Accessible Personal Data Manager
 
+```admonish warning title="Syntax transfer warning — JAVA"
+Java uses braces, semicolons, `&&`/`||`/`!`, and `else if`. `String` is capitalized. Use `.equals` for String content; `==` compares references.
+
+**Lesson-specific checkpoint:** Capstone: validate module boundaries, types/interfaces, formats, and build commands.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit develops capstone — accessible personal data manager through the same shared problem contexts and assessment expectations used across the general-purpose language tracks, expressed with Java 25 syntax, APIs, and static typing.

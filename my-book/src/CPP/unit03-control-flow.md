@@ -1,5 +1,14 @@
 # Unit 3: Control Flow
 
+```admonish warning title="Syntax transfer warning — CPP"
+C++ uses braces and semicolons. `std::cout << value;` is not C's `printf(...)` or Java's `System.out.println(...)`; include headers and qualify standard-library names.
+
+**Lesson-specific checkpoint:** Control flow: verify conditional keywords, Boolean operators, block delimiters, and punctuation; `elif`/`else if`, `and`/`&&`, and braces/indentation are not interchangeable.
+
+When an example fails, identify the language first. Then check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit covers Boolean expressions, conditionals, lists or arrays, iteration, string operations. Follow the same problem progression as Python so that the main comparison is language syntax and semantics. Use the worked examples as starting points, then complete the activities independently.
