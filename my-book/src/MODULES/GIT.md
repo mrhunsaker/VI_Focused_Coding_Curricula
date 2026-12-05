@@ -1,5 +1,12 @@
 # Git and Version Control
 
+```admonish warning title="Syntax boundary warning — GIT"
+Git commands are shell commands, not programming-language statements. Bash uses `$VAR` and `$(command)`; PowerShell uses `$Variable` and `$(...)` with different quoting and pipeline rules. Git option names and path quoting are separate from the shell's syntax. Never paste a Bash command into PowerShell without checking each expansion and quote.
+
+If a copied example fails, first identify which parser owns the text: Markdown, shell, SQL, regex, HTML, CSS, or the embedded programming language. Then consult that syntax's own rules instead of changing punctuation by trial and error.
+```
+
+
 ## Purpose
 
 Git is the distributed version control system used by nearly all modern software development. It records the history of a project as a series of snapshots, lets multiple people work concurrently, and provides the mechanism for reviewing and reverting changes. This module introduces Git as a command-line workflow: repositories, commits, branches, remotes, and collaboration through pull requests, with attention to how each step reads in a non-visual environment.
