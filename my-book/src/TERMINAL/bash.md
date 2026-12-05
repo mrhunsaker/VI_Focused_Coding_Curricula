@@ -290,6 +290,10 @@ printf 'Hello, %s\\n' "$student"
 
 Quote variable expansions in most cases: `"$student"` preserves the value as one argument, including spaces and wildcard characters. Unquoted `$student` can undergo word splitting and filename expansion. Use `"${student}"` when braces make the variable boundary clearer, especially next to other text.
 
+```admonish warning title="Quote expansions to preserve argument boundaries"
+Unquoted expansions can split one value into several words and expand wildcard characters into filenames. Use `"$name"` for ordinary argument passing; use deliberate array expansion such as `"${items[@]}"` when passing each array element separately.
+```
+
 A variable is not automatically a setting that every program can see. Bash has **shell variables** in the current shell. An **environment variable** is exported so that child processes started by the shell can inherit it:
 
 ```bash
@@ -300,6 +304,10 @@ python3 -c 'import os; print(os.getenv("COURSE_LEVEL"))'
 ```
 
 The child process can read the exported environment variable, but it cannot directly change the parent Bash shell's variables. A child process cannot normally update its parent's environment. Use environment variables for configuration that a launched program needs; use ordinary shell variables for values used by the current shell or script.
+
+```admonish warning title="Exported values flow to children, not back to parents"
+A child process inherits exported environment values when it starts, but changes made by that child do not rewrite the parent shell's environment. Use command output, files, or another explicit communication mechanism when a child must return information.
+```
 
 You can also give a variable a temporary value for one command:
 
@@ -355,6 +363,10 @@ printf 'Last item: %s\\n' "$item"
 ```
 
 A pipeline or command substitution may run in a subshell depending on context. Changes made only in that subshell do not update the parent shell. This is a frequent source of surprises when trying to set a variable inside a piped loop.
+
+```admonish warning title="A piped loop may not update the parent shell"
+Bash commonly runs pipeline components in subshell environments. Do not assume that a variable assigned inside `producer | while read ...` will still contain the changed value afterward. Choose a loop form whose process behavior is explicit for your task.
+```
 
 ### Variables used transiently in loops
 
