@@ -4,7 +4,8 @@
 - Corrected the contributors badge URL to use Shields.io's `github/contributors/{owner}/{repo}` endpoint; the previous URL incorrectly appended GitHub's web-page path suffix to the badge endpoint.
 - Kept the mdBook documentation, last-commit, pull-request guidance, and GitHub Actions workflow badges. The last-commit badge explicitly tracks `main`.
 - Corrected local build instructions to run from `my-book/`, install the required `mdbook-admonish` preprocessor with Cargo, and open the configured `my-book/docs/index.html` output.
-- Updated the textbook overview to explain lesson-level syntax-transfer warnings, the shared execution-model and maintainability material, Bash/PowerShell variable and scope guidance, and the expanded glossary for all 13 language tracks and both shell tracks.
+- Updated the root README reference section and the textbook overview to explain lesson-level syntax-transfer warnings, the shared execution-model and maintainability material, Bash/PowerShell variable and scope guidance, and the expanded glossary for all 13 language tracks and both shell tracks.
+- Corrected the root README repository tree so it reflects the actual `my-book/book.toml` and `my-book/src/` layout.
 - Validation: confirmed the repository license metadata is CC0-1.0, a GitHub Release exists, GitHub identifies HTML as the repository's top language, and the corrected contributors endpoint follows Shields.io's documented path format. Full mdBook and live badge rendering checks remain dependent on the GitHub Actions build and a browser check.
 
 ## 2026-11-08 — Foundations lesson on self-documenting code
