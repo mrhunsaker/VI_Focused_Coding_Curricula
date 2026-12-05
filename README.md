@@ -108,7 +108,7 @@ These are orientation points, not exclusive boundaries. Language selection shoul
 
 ## Student reference tools
 
-Each language curriculum includes a topic index mapping terms, APIs, setup tasks, and concepts to the lessons where they are taught. Each language and focused-module introduction also provides a curated bibliography of introductory books, with notes on edition, prerequisites, and version differences where relevant. The Foundations introduction and Bash/PowerShell tracks include their own reading recommendations. The shared [Programming Code Glossary](backmatter/GLOSSARY.md) defines common and language-specific terminology. The [mdBook table of contents](SUMMARY.md) is the authoritative navigation for the published textbook.
+Each language curriculum includes a topic index mapping terms, APIs, setup tasks, and concepts to the lessons where they are taught. Language lessons also include syntax-transfer admonitions that identify common cross-language misunderstandings for the topic being studied. The Computing Foundations Primer covers execution models, programming paradigms, algorithmic complexity, loop selection, recursion, and maintainable error handling. The Bash and PowerShell tracks include variable expansion, argument passing, environment-variable inheritance, and scope. Each language and focused-module introduction also provides a curated bibliography of introductory books, with notes on edition, prerequisites, and version differences where relevant. The shared [Programming Code Glossary](backmatter/GLOSSARY.md) defines common and language-specific terminology across all 13 language tracks and both shell tracks. The [mdBook table of contents](SUMMARY.md) is the authoritative navigation for the published textbook.
 
 ## Accessibility approach
 
@@ -175,36 +175,31 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_STYLE.md](CODE_STYLE.md), and [CO
 
 ```text
 .
-├── OVERALL_README.md       # Curriculum overview included in the mdBook
-├── SUMMARY.md              # Complete mdBook table of contents
-├── book.toml               # mdBook configuration
-├── FOUNDATIONS/            # Shared computing foundations
-├── TERMINAL/               # Bash and PowerShell prerequisite tracks
-├── DEVELOPMENT/            # IDE, project environments, containers, and audits
-├── PYTHON/                 # Python curriculum
-├── JAVASCRIPT/             # JavaScript curriculum
-├── TYPESCRIPT/             # TypeScript curriculum
-├── JAVA/                   # Java curriculum
-├── KOTLIN/                 # Kotlin curriculum
-├── C/                      # C curriculum
-├── CPP/                    # C++ curriculum
-├── CSHARP/                 # C# curriculum
-├── JULIA/                  # Julia curriculum
-├── SWIFT/                  # Swift curriculum
-├── RUST/                   # Rust curriculum
-├── GO/                     # Go curriculum
-├── LUA/                    # Lua curriculum
-├── MODULES/                # Git, HTML/CSS, Markdown, R, regex, SQL, structured data, and web accessibility modules
-├── backmatter/             # Glossary, indexes, and teacher resources
-├── .github/workflows/      # mdBook build and GitHub Pages deployment
-├── CHANGES.md              # Project change log
-├── CONTRIBUTING.md         # Contribution process
-├── CODE_STYLE.md           # Editorial and code-example conventions
-├── CODE_OF_CONDUCT.md      # Community standards
-├── SECURITY.md             # Security reporting policy
-└── LICENSE                 # Project license
+├── README.md
+├── CHANGES.md
+├── CONTRIBUTING.md
+├── CODE_STYLE.md
+├── CODE_OF_CONDUCT.md
+├── SECURITY.md
+├── LICENSE
+├── .github/
+│   └── workflows/
+│       └── mdbook.yml
+└── my-book/
+    ├── book.toml
+    └── src/
+        ├── SUMMARY.md
+        ├── OVERALL_README.md
+        ├── FOUNDATIONS/
+        ├── TERMINAL/
+        ├── DEVELOPMENT/
+        ├── C/ CPP/ CSHARP/ GO/ JAVA/
+        ├── JAVASCRIPT/ JULIA/ KOTLIN/ LUA/
+        ├── PYTHON/ RUST/ SWIFT/ TYPESCRIPT/
+        ├── MODULES/
+        ├── backmatter/
+        └── images/
 ```
-
 `cs_curriculum_final/` is a reference-only directory from the original conversion work. It is not part of the published book and must not be modified during routine curriculum contributions.
 
 ## Project policies
