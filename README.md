@@ -2,6 +2,7 @@
 
 [![License](https://img.shields.io/github/license/mrhunsaker/VI_Focused_Coding_Curricula)](LICENSE)
 [![Documentation](https://img.shields.io/badge/docs-mdBook-blue)](https://mrhunsaker.github.io/VI_Focused_Coding_Curricula/)
+![GitHub Release](https://img.shields.io/github/v/release/mrhunsaker/VI_Focused_Coding_Curricula)
 [![Last commit](https://img.shields.io/github/last-commit/mrhunsaker/VI_Focused_Coding_Curricula?branch=main)](https://github.com/mrhunsaker/VI_Focused_Coding_Curricula/commits/main)
 [![Contributors](https://img.shields.io/github/contributors/mrhunsaker/VI_Focused_Coding_Curricula)](https://github.com/mrhunsaker/VI_Focused_Coding_Curricula/graphs/contributors)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -158,7 +159,7 @@ mdbook build
 
 The generated `my-book/docs/` directory is build output and is intentionally ignored by Git. Edit the maintained Markdown source under `my-book/src/`, `my-book/src/SUMMARY.md`, or `my-book/book.toml`, then rebuild. Pushes to `main` trigger the GitHub Actions workflow that installs mdBook and `mdbook-admonish`, builds the book, and deploys the site.
 
-The badges above intentionally omit a release-version badge because the repository does not currently publish a GitHub Release. The contributor badge uses the Shields.io GitHub contributors endpoint (without the GitHub web-page path suffix).
+The release badge reflects the repository's published GitHub Release. The contributor badge uses the Shields.io GitHub contributors endpoint (without the GitHub web-page path suffix).
 
 ## Contribute to the living textbook
 
