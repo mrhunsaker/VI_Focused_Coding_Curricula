@@ -1,11 +1,9 @@
 # Accessible Introduction to Computer Science
 
-[![License](https://img.shields.io/badge/LICENSE-CC0%201.0-blue.svg?)](LICENSE)
-![GitHub top language](https://img.shields.io/github/languages/top/mrhunsaker/VI_Focused_Coding_Curricula)
+[![License](https://img.shields.io/github/license/mrhunsaker/VI_Focused_Coding_Curricula)](LICENSE)
 [![Documentation](https://img.shields.io/badge/docs-mdBook-blue)](https://mrhunsaker.github.io/VI_Focused_Coding_Curricula/)
-[![Last commit](https://img.shields.io/github/last-commit/mrhunsaker/VI_Focused_Coding_Curricula)](https://github.com/mrhunsaker/VI_Focused_Coding_Curricula/commits/main)
-![GitHub Release](https://img.shields.io/github/v/release/mrhunsaker/VI_Focused_Coding_Curricula)
-[![Contributors](https://img.shields.io/github/contributors/mrhunsaker/VI_Focused_Coding_Curricula/graphs/contributors)](https://github.com/mrhunsaker/VI_Focused_Coding_Curricula/graphs/contributors)
+[![Last commit](https://img.shields.io/github/last-commit/mrhunsaker/VI_Focused_Coding_Curricula?branch=main)](https://github.com/mrhunsaker/VI_Focused_Coding_Curricula/commits/main)
+[![Contributors](https://img.shields.io/github/contributors/mrhunsaker/VI_Focused_Coding_Curricula)](https://github.com/mrhunsaker/VI_Focused_Coding_Curricula/graphs/contributors)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Build and deploy mdBook](https://github.com/mrhunsaker/VI_Focused_Coding_Curricula/actions/workflows/mdbook.yml/badge.svg)](https://github.com/mrhunsaker/VI_Focused_Coding_Curricula/actions/workflows/mdbook.yml)
 
@@ -134,23 +132,33 @@ Accessibility is an ongoing quality goal, not a claim that every page or third-p
 
 To build locally:
 
-1. Install mdBook using the [official installation instructions](https://rust-lang.github.io/mdBook/guide/installation.html).
+1. Install [mdBook](https://rust-lang.github.io/mdBook/guide/installation.html) and the Rust toolchain (Cargo).
 2. Clone this repository.
-3. From the repository root, run:
+3. Install the admonition preprocessor used by the book:
 
 ```sh
+cargo install mdbook-admonish --locked
+```
+
+4. Change into the book project directory and build:
+
+```sh
+cd my-book
 mdbook build
 ```
 
-On Windows PowerShell, the command is the same:
+On Windows PowerShell:
 
 ```powershell
+Set-Location my-book
 mdbook build
 ```
 
-4. Open `book/index.html` in a browser, or run `mdbook serve` and open the local address printed by mdBook.
+5. Open `my-book/docs/index.html` in a browser, or run `mdbook serve` from `my-book/` and open the local address printed by mdBook.
 
-The generated `book/` directory is build output and is intentionally ignored by Git. Edit the Markdown source, `SUMMARY.md`, or `book.toml`, then rebuild. Pushes to `main` trigger the workflow that builds and deploys the site.
+The generated `my-book/docs/` directory is build output and is intentionally ignored by Git. Edit the maintained Markdown source under `my-book/src/`, `my-book/src/SUMMARY.md`, or `my-book/book.toml`, then rebuild. Pushes to `main` trigger the GitHub Actions workflow that installs mdBook and `mdbook-admonish`, builds the book, and deploys the site.
+
+The badges above intentionally omit a release-version badge because the repository does not currently publish a GitHub Release. The contributor badge uses the Shields.io GitHub contributors endpoint (without the GitHub web-page path suffix).
 
 ## Contribute to the living textbook
 
