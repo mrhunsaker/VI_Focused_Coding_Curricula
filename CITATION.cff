@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: >-
+  If you use or adapt these lessons, please cite this educational resource.
+  Use the preferred citation below and consult CITATION.md for APA, MLA,
+  Chicago, and BibTeX examples. For reproducibility, include the date accessed
+  and identify the release tag or commit SHA when citing a fixed version.
+title: Accessible Introduction to Computer Science
+type: book
+authors:
+  - family-names: Hunsaker
+    given-names: Michael Ryan
+abstract: >-
+  An accessibility-first, open educational resource for learning computer
+  science and software development. The living textbook includes thirteen
+  programming-language curricula, focused modules on software and data
+  technologies, and Bash and PowerShell terminal prerequisites. It is designed
+  especially for learners who are blind or visually impaired and use screen
+  readers, while remaining useful to anyone who prefers keyboard-first,
+  text-based instruction.
+keywords:
+  - computer science education
+  - programming education
+  - accessible education
+  - screen readers
+  - visual impairment
+  - programming languages
+  - software development
+  - open educational resources
+license: CC0-1.0
+repository-code: 'https://github.com/mrhunsaker/VI_Focused_Coding_Curricula'
+url: 'https://mrhunsaker.github.io/VI_Focused_Coding_Curricula/'
+preferred-citation:
+  type: book
+  title: Accessible Introduction to Computer Science
+  authors:
+    - family-names: Hunsaker
+      given-names: Michael Ryan
+  year: 2026
+  url: 'https://mrhunsaker.github.io/VI_Focused_Coding_Curricula/'
