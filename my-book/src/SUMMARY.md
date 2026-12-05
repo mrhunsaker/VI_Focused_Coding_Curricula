@@ -18,6 +18,7 @@
 
 - [Foundations overview](FOUNDATIONS/FOUNDATIONS_README.md)
   - [Unit P: Computing Foundations Primer](FOUNDATIONS/unit-p-computing-foundations.md)
+  - [Lesson P.8: Execution Models, Programming Paradigms, and Maintainable Control Flow](FOUNDATIONS/unit-p-computing-foundations.md#lesson-p8-execution-models-programming-paradigms-and-maintainable-control-flow)
 
 # C
 

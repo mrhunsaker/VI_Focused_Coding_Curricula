@@ -1,5 +1,14 @@
 # Unit 0: Accessible Environment and Toolchain
 
+```admonish warning title="Syntax transfer warning — RUST"
+Rust uses `let`/`let mut`. Most statements end in `;`, but a final expression without it returns a value. Match arms use `=>`; return types use `->`.
+
+**Lesson-specific checkpoint:** Toolchain: verify compiler/interpreter, extension, and run command.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 
 **Before you start:** complete [Unit P: Computing Foundations Primer](../FOUNDATIONS/unit-p-computing-foundations.md). It explains the language-neutral vocabulary and concepts used in every language track, using non-visual examples.
 

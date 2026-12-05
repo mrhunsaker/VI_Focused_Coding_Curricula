@@ -1,5 +1,14 @@
 # Unit 4: Data Structures — Lists and Dictionaries
 
+```admonish warning title="Syntax transfer warning — LUA"
+Lua blocks use `then` and `end`; inequality is `~=`, concatenation is `..`, and logical operators are `and`/`or`/`not`. Sequence indices begin at 1.
+
+**Lesson-specific checkpoint:** Data structures: check indexing origin, collection literal syntax, mutability, and length/count conventions.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Work with sequence tables, sorting, fixed and read-only records, dictionaries, and stable traversal of the shared inventory.

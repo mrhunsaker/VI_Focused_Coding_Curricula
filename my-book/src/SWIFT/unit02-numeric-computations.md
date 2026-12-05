@@ -1,5 +1,14 @@
 # Unit 2: Numeric Computations
 
+```admonish warning title="Syntax transfer warning — SWIFT"
+Swift uses `let`/`var`, braces, and `&&`/`||`/`!`. `?` marks an optional type. `==` tests value equality; `===` tests class identity.
+
+**Lesson-specific checkpoint:** Numeric work: check integer/floating division, conversion, literal types, and precedence.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Design calculations by naming inputs, deriving intermediate values, and verifying results. Swift's numeric operators do not perform implicit conversions between integer and floating-point types. `readLine()` returns `String?`; unwrap or validate it before use. Foundation supplies formatting and common mathematical functions.

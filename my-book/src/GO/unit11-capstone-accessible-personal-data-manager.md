@@ -1,5 +1,14 @@
 # Unit 11: Capstone — Accessible Personal Data Manager
 
+```admonish warning title="Syntax transfer warning — GO"
+Go requires braces on the control line. `:=` declares; `=` assigns. Use `else if`, `&&`, `||`, and `!`; omit parentheses around `if` conditions.
+
+**Lesson-specific checkpoint:** Capstone: validate module boundaries, types/interfaces, formats, and build commands.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Build a personal data manager with the shared record schema, storage, search and completion, acceptance tests, and a documentation and accessibility check.

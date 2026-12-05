@@ -1,5 +1,14 @@
 # Unit 3: Control Flow
 
+```admonish warning title="Syntax transfer warning — GO"
+Go requires braces on the control line. `:=` declares; `=` assigns. Use `else if`, `&&`, `||`, and `!`; omit parentheses around `if` conditions.
+
+**Lesson-specific checkpoint:** Control flow: verify conditional keywords, Boolean operators, delimiters, and punctuation; `elif`/`else if`, `and`/`&&`, and braces/indentation differ.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 This unit develops control flow using Go's types, packages, and standard-library conventions. Prerequisites: the previous units and a working Go module. Use shared canonical course datasets and test boundary conditions, error paths, and accessible interaction.
 

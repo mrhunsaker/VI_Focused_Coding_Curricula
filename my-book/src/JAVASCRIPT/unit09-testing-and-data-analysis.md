@@ -1,5 +1,14 @@
 # Unit 9: Testing and Data Analysis
 
+```admonish warning title="Syntax transfer warning — JAVASCRIPT"
+JavaScript uses `{}` blocks and `&&`/`||`/`!`, not Python's logical words. `=` assigns; `===` is strict equality. Use `let`/`const`.
+
+**Lesson-specific checkpoint:** Testing: confirm assertion names, discovery conventions, annotations, and runner commands.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 This unit follows the Python sequence: test a function, test a class, generate random values, analyze text, and process CSV data. Reuse the canonical score list, text sample, inventory, and CSV column names.
 

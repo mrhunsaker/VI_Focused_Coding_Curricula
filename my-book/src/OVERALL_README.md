@@ -26,6 +26,14 @@ Review the [IDE and editor guide](DEVELOPMENT/IDE_SETUP.md) and [Environment Iso
 
 Project-defined **development containers** receive particular emphasis when a course requires a consistent compiler, runtime, linter, formatter, test runner, or supporting service. The guides explain the relationship between development containers, Docker, and Podman and how project-level environments support reproducible learning and assessment.
 
+## Syntax transfer, execution models, and shared reference material
+
+The language curricula include short **syntax-transfer admonitions** that call out differences learners may encounter when moving between languages. These reminders focus on the current lesson topic—such as assignment, comparison, iteration, data structures, functions, errors, and toolchains—rather than assuming that similar-looking syntax has identical behavior. Treat each language's examples and official documentation as authoritative for that language.
+
+The Computing Foundations Primer includes a cross-language lesson on ahead-of-time compilation, interpreted and virtual-machine execution, programming paradigms, algorithmic complexity, loop selection and termination, recursion, and maintainable error handling. The Bash and PowerShell tracks also explain variable expansion, command arguments, environment-variable inheritance, and scope.
+
+Use the shared [Programming Code Glossary](backmatter/GLOSSARY.md) as the reference for general computer-science vocabulary and language-specific terms across all 13 language curricula, plus Bash and PowerShell. The glossary complements each language's topic index; it does not replace lesson context or official language references.
+
 ## Purpose and learning philosophy
 
 The goal is not simply to teach syntax. Learners should develop the habits used to solve problems with computers: clarify requirements, decompose a task, represent information, design an algorithm, implement it, test it, interpret errors, revise the solution, and explain their decisions.
@@ -212,7 +220,7 @@ Learners, teachers, developers, and accessibility specialists are invited to con
 - Use [GitHub Issues](https://github.com/mrhunsaker/VI_Focused_Coding_Curricula/issues) to report errors, broken links, unclear explanations, outdated setup instructions, or accessibility barriers.
 - Use [Pull Requests](https://github.com/mrhunsaker/VI_Focused_Coding_Curricula/pulls) to propose corrections and additions.
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md), follow [CODE_STYLE.md](CODE_STYLE.md), and respect the [Code of Conduct](CODE_OF_CONDUCT.md). Record textbook-source changes in [CHANGES.md](CHANGES.md).
+Read [CONTRIBUTING.md](../../CONTRIBUTING.md), follow [CODE_STYLE.md](../../CODE_STYLE.md), and respect the [Code of Conduct](../../CODE_OF_CONDUCT.md). Record textbook-source changes in [CHANGES.md](../../CHANGES.md).
 
 ## References and acknowledgments
 

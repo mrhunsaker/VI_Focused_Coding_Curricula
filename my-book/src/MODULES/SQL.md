@@ -1,5 +1,12 @@
 # SQL: Relational Databases
 
+```admonish warning title="Syntax boundary warning — SQL"
+SQL keywords are generally case-insensitive, but identifiers and string literals follow database-specific rules. Strings use single quotes; double quotes often delimit identifiers. `=` compares values in a predicate, while `:=` and `==` belong to other languages or dialect-specific contexts. Check the target database's dialect before copying syntax.
+
+If a copied example fails, first identify which parser owns the text: Markdown, shell, SQL, regex, HTML, CSS, or the embedded programming language. Then consult that syntax's own rules instead of changing punctuation by trial and error.
+```
+
+
 ## Purpose
 
 SQL (Structured Query Language) is the standard language used to define, query, and manipulate data in relational database systems. This module introduces relational concepts and the core query patterns used to retrieve and maintain structured data.

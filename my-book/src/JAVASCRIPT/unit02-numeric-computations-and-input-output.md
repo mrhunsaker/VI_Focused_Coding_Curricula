@@ -1,5 +1,14 @@
 # Unit 2: Numeric Computations and Input/Output
 
+```admonish warning title="Syntax transfer warning — JAVASCRIPT"
+JavaScript uses `{}` blocks and `&&`/`||`/`!`, not Python's logical words. `=` assigns; `===` is strict equality. Use `let`/`const`.
+
+**Lesson-specific checkpoint:** Numeric work: check integer/floating division, conversion, literal types, and precedence.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 **Runtime baseline:** Node.js 26.x. Examples use built-in ECMAScript and Node.js APIs; no third-party package is required for these lessons.
 
 ## Overview

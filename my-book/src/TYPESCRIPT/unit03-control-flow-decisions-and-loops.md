@@ -1,5 +1,14 @@
 # Unit 3: Control Flow — Decisions and Loops
 
+```admonish warning title="Syntax transfer warning — TYPESCRIPT"
+TypeScript uses JavaScript runtime syntax: braces, `&&`/`||`/`!`, and `===`. Type annotations use `:`; assignment uses `=`. Types are erased at runtime.
+
+**Lesson-specific checkpoint:** Control flow: verify conditional keywords, Boolean operators, delimiters, and punctuation; `elif`/`else if`, `and`/`&&`, and braces/indentation differ.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Use boolean logic, grade decisions, arrays, iteration, and text operations. The TypeScript adaptation preserves the shared Python curriculum's learning objectives, datasets, expected results, and assessment criteria while teaching TypeScript's compile-time type system and JavaScript runtime behavior.

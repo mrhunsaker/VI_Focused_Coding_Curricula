@@ -1,5 +1,14 @@
 # Unit 1: Foundations of Computing
 
+```admonish warning title="Syntax transfer warning — SWIFT"
+Swift uses `let`/`var`, braces, and `&&`/`||`/`!`. `?` marks an optional type. `==` tests value equality; `===` tests class identity.
+
+**Lesson-specific checkpoint:** Foundations: distinguish declaration, initialization, assignment, and comparison; similar-looking operators are not portable.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Computer science expresses problems as precise inputs, transformations, and outputs. A program executes statements in order unless control flow changes that order. Swift is statically typed with type inference; `let` creates an immutable binding and `var` a mutable binding.

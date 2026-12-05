@@ -1,5 +1,14 @@
 # Unit 6: Functions
 
+```admonish warning title="Syntax transfer warning — KOTLIN"
+Kotlin uses `val`/`var`, braces, and `&&`/`||`/`!`. `==` checks structural equality; `===` checks identity. Handle nullable values.
+
+**Lesson-specific checkpoint:** Functions: check parameter/return type placement, parentheses, and explicit `return` requirements.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Define functions, pass arguments, return results, process collections in functions, and accept a variable number of arguments.

@@ -1,5 +1,14 @@
 # Unit 10: Project-Based Learning
 
+```admonish warning title="Syntax transfer warning — CPP"
+C++ uses braces and semicolons. `std::cout << value;` is not C's `printf(...)` or Java's `System.out.println(...)`; include headers and qualify standard-library names.
+
+**Lesson-specific checkpoint:** Project work: verify imports, package/module names, entry points, and build commands before reusing snippets.
+
+When an example fails, identify the language first. Then check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit covers requirements, top-down design, text adventure, command-line to-do manager, accessible validation. Follow the same problem progression as Python so that the main comparison is language syntax and semantics. Use the worked examples as starting points, then complete the activities independently.

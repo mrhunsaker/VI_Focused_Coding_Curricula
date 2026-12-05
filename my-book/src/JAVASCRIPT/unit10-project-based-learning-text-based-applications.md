@@ -1,5 +1,14 @@
 # Unit 10: Project-Based Learning — Text-Based Applications
 
+```admonish warning title="Syntax transfer warning — JAVASCRIPT"
+JavaScript uses `{}` blocks and `&&`/`||`/`!`, not Python's logical words. `=` assigns; `===` is strict equality. Use `let`/`const`.
+
+**Lesson-specific checkpoint:** Project work: verify imports, package names, entry points, and build commands before reusing snippets.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 The projects preserve the Python track's requirements and user interaction. The text adventure uses the shared five-room graph (`start_room`, `tunnel`, `clearing`, `locked_door_room`, and `treasure_room`) and the shiny-key puzzle. The command-line to-do manager supports add, view, complete, delete, and JSON persistence.
 

@@ -1,5 +1,14 @@
 # Unit 9: Testing and Data Analysis
 
+```admonish warning title="Syntax transfer warning — SWIFT"
+Swift uses `let`/`var`, braces, and `&&`/`||`/`!`. `?` marks an optional type. `==` tests value equality; `===` tests class identity.
+
+**Lesson-specific checkpoint:** Testing: confirm assertion names, discovery conventions, annotations, and runner commands.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Test pure functions and stateful types with assertions or XCTest in a package. Floating-point comparisons often need tolerances. Foundation and Swift standard-library collections support text and data processing; robust CSV requires a parser that understands quoting and escaping.

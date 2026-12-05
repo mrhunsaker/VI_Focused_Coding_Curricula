@@ -1,5 +1,14 @@
 # Unit 8: Files and Exceptions
 
+```admonish warning title="Syntax transfer warning — SWIFT"
+Swift uses `let`/`var`, braces, and `&&`/`||`/`!`. `?` marks an optional type. `==` tests value equality; `===` tests class identity.
+
+**Lesson-specific checkpoint:** Files and errors: check path escaping, modes, resource closing, and exception/result handling.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Foundation provides file URLs, FileManager, String file I/O, FileHandle, and Codable. File APIs can throw; handle errors with `do`/`catch`, use `defer` for scope cleanup, and encode structured records with JSONEncoder and JSONDecoder.

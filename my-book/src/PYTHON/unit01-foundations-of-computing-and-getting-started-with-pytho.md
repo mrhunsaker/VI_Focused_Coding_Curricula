@@ -1,5 +1,14 @@
 # Unit 1: Foundations of Computing and Getting Started with Python
 
+```admonish warning title="Syntax transfer warning — PYTHON"
+Python uses a colon and indentation for blocks. Logical operators are `and`/`or`/`not`; `&&`/`||`/`!` are syntax errors. Use `elif`, not `else if`.
+
+**Lesson-specific checkpoint:** Foundations: distinguish declaration, initialization, assignment, and comparison; similar-looking operators are not portable.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 **Compatibility:** All code examples in this curriculum target Python 3.12 and newer. The course avoids syntax and APIs introduced after Python 3.12.

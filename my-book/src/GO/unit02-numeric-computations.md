@@ -1,5 +1,14 @@
 # Unit 2: Numeric Computations
 
+```admonish warning title="Syntax transfer warning — GO"
+Go requires braces on the control line. `:=` declares; `=` assigns. Use `else if`, `&&`, `||`, and `!`; omit parentheses around `if` conditions.
+
+**Lesson-specific checkpoint:** Numeric work: check integer/floating division, conversion, literal types, and precedence.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 This unit develops numeric computations using Go's types, packages, and standard-library conventions. Prerequisites: the previous units and a working Go module. Use shared canonical course datasets and test boundary conditions, error paths, and accessible interaction.
 

@@ -1,5 +1,14 @@
 # Unit 8: Files, Errors, and Persistence
 
+```admonish warning title="Syntax transfer warning — C"
+C uses braces and semicolons. Assignment is `=`, comparison is `==`; logical operators are `&&` and `||`, not Python's `and`/`or`. Use `else if`, not `elif`.
+
+**Lesson-specific checkpoint:** Files and errors: check path escaping, file modes, resource closing, and exception/result handling.
+
+When an example fails, identify the language first. Then check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Read and write files with explicit error checks and resource cleanup. Distinguish standard C error reporting from exceptions, and use a maintained external library for JSON rather than ad hoc parsing.

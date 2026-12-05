@@ -1,5 +1,14 @@
 # Unit 5: User Input and `while` Loops
 
+```admonish warning title="Syntax transfer warning — JAVASCRIPT"
+JavaScript uses `{}` blocks and `&&`/`||`/`!`, not Python's logical words. `=` assigns; `===` is strict equality. Use `let`/`const`.
+
+**Lesson-specific checkpoint:** Input and iteration: distinguish text input from numeric parsing; check inclusive/exclusive range boundaries.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 This unit builds on terminal input and introduces sentinel-controlled repetition, loop flags, `break`, and `continue`. The goal is to create predictable interactive programs with explicit stopping conditions.
 

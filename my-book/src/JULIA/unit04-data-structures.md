@@ -1,5 +1,14 @@
 # Unit 4: Data Structures
 
+```admonish warning title="Syntax transfer warning — JULIA"
+Julia closes blocks with `end`; `elseif` is one word. Use `&&`/`||` for scalar logic. Arrays are 1-indexed.
+
+**Lesson-specific checkpoint:** Data structures: check indexing origin, collection literal syntax, mutability, and length/count conventions.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit covers sequence mutation, sorting, immutable records, maps, dictionaries, traversal. Follow the same problem progression as Python so that the main comparison is language syntax and semantics. Use the worked examples as starting points, then complete the activities independently.

@@ -1,5 +1,14 @@
 # Unit 6: Functions and Methods
 
+```admonish warning title="Syntax transfer warning — JAVA"
+Java uses braces, semicolons, `&&`/`||`/`!`, and `else if`. `String` is capitalized. Use `.equals` for String content; `==` compares references.
+
+**Lesson-specific checkpoint:** Functions: check parameter/return type placement, parentheses, and explicit `return` requirements.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit develops functions and methods through the same shared problem contexts and assessment expectations used across the general-purpose language tracks, expressed with Java 25 syntax, APIs, and static typing.

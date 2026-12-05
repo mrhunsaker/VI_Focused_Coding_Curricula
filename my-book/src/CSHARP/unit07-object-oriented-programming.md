@@ -1,5 +1,14 @@
 # Unit 7: Object-Oriented Programming
 
+```admonish warning title="Syntax transfer warning — CSHARP"
+C# uses braces, semicolons, and `&&`/`||`/`!`, not Python's logical words. Use `Console.WriteLine`; capitalization matters.
+
+**Lesson-specific checkpoint:** Types and objects: verify class/struct syntax, constructors, member access, visibility, and receiver conventions.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit covers types/classes, instances, fields, methods, inheritance or interfaces, composition. Follow the same problem progression as Python so that the main comparison is language syntax and semantics. Use the worked examples as starting points, then complete the activities independently.

@@ -1,5 +1,14 @@
 # Unit 5: User Input and `while` Loops
 
+```admonish warning title="Syntax transfer warning — PYTHON"
+Python uses a colon and indentation for blocks. Logical operators are `and`/`or`/`not`; `&&`/`||`/`!` are syntax errors. Use `elif`, not `else if`.
+
+**Lesson-specific checkpoint:** Input and iteration: distinguish text input from numeric parsing; check inclusive/exclusive range boundaries.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit focuses on obtaining diverse input from users and controlling program execution through indefinite loops.

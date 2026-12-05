@@ -1,5 +1,14 @@
 # Unit 8: Files and Error Handling
 
+```admonish warning title="Syntax transfer warning — RUST"
+Rust uses `let`/`let mut`. Most statements end in `;`, but a final expression without it returns a value. Match arms use `=>`; return types use `->`.
+
+**Lesson-specific checkpoint:** Files and errors: check path escaping, modes, resource closing, and exception/result handling.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 This unit develops files and error handling through Rust's type system and standard library. Prerequisites: prior units, a working Cargo project, and the ability to read compiler diagnostics. Preserve shared course datasets and test boundary conditions explicitly.
 

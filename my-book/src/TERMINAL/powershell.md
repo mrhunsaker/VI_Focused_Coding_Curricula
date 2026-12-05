@@ -1,5 +1,12 @@
 # PowerShell Track: Windows 11 Terminal Skills
 
+```admonish warning title="Syntax boundary warning — PowerShell"
+PowerShell variables use `$Name`; assignment uses `=`, comparison commonly uses `-eq`/`-ne`, and environment variables use `$env:NAME`. Bash uses `$NAME`, `==` in test contexts, and Unix utilities. PowerShell's pipeline passes objects rather than Bash's usual text streams, so commands and quoting do not translate mechanically.
+
+If a copied example fails, first identify which parser owns the text: Markdown, shell, SQL, regex, HTML, CSS, or the embedded programming language. Then consult that syntax's own rules instead of changing punctuation by trial and error.
+```
+
+
 ## Scope
 
 This track uses PowerShell 7-compatible syntax and commands that are also available in the Windows PowerShell shipped with Windows 11 unless otherwise noted. PowerShell is a command shell and scripting language. The examples use native PowerShell commands rather than Command Prompt syntax.
@@ -264,7 +271,204 @@ Get-Command python
 3. Intentionally enter a misspelled harmless command and read the error.
 4. Start a long-running command such as `Start-Sleep -Seconds 60`, then stop it with Ctrl+C.
 
-## Lesson 8: Integrated practice project
+## Lesson 8: Variables, parameters, and scope in PowerShell
+
+### Learning objectives
+
+- Create and expand PowerShell variables.
+- Pass values to commands and functions through parameters.
+- Distinguish PowerShell variables from environment variables.
+- Explain local, script, and global scope.
+- Understand how loop variables and temporary values behave during and after a function or loop.
+
+### Concepts: a variable is a named value
+
+A variable stores a value under a name. PowerShell variable names begin with a dollar sign, and assignment uses `=`:
+
+```powershell
+$student = "Avery"
+Write-Output "Hello, $student"
+```
+
+PowerShell variable names are generally case-insensitive. Double-quoted strings expand variables; single-quoted strings are literal:
+
+```powershell
+$course = "Terminal basics"
+"Course: $course"
+'Course: $course'
+```
+
+The first string includes the variable's value. The second contains the literal characters `$course`.
+
+```admonish warning title="Quote strings deliberately"
+Use single quotes when text must remain literal. Use double quotes when variable expansion is intended. When a value is passed as an argument, quote strings that may contain spaces; do not assume that quoting rules are identical to Bash.
+```
+
+PowerShell variables are not automatically environment variables. A PowerShell variable such as `$course` belongs to PowerShell's scope system. An environment variable is accessed through the `Env:` drive, commonly written `$env:NAME`:
+
+```powershell
+$course = "Terminal basics"
+$env:CLASS_LEVEL = "beginner"
+Write-Output $env:CLASS_LEVEL
+```
+
+Child processes started by PowerShell inherit the environment variables that are present in their process environment. They do not automatically receive ordinary PowerShell variables. A child process cannot normally change its parent PowerShell process's environment or variables.
+
+```admonish warning title="Environment variables cross process boundaries"
+Changing `$env:NAME` changes the environment of the current PowerShell process and its subsequently launched children. It does not create a temporary block-local value. Restore an earlier value when a script temporarily changes shared process configuration.
+```
+
+You can also set an environment variable for a command or process temporarily by saving the old value, setting the new value, starting the process, and restoring the old value. Remember that `$env:` changes the current PowerShell process environment until changed back or the shell exits; it is not block-local:
+
+```powershell
+$oldMode = $env:MODE
+try {
+    $env:MODE = "practice"
+    py -3 -c "import os; print(os.getenv('MODE'))"
+}
+finally {
+    if ($null -eq $oldMode) {
+        Remove-Item Env:MODE -ErrorAction SilentlyContinue
+    } else {
+        $env:MODE = $oldMode
+    }
+}
+```
+
+This example deliberately restores the previous environment value, including the case where it was absent.
+
+### Passing values to commands and functions
+
+A command receives arguments through parameters. PowerShell functions can declare named parameters in a `param(...)` block:
+
+```powershell
+function Show-FileName {
+    param(
+        [string]$FileName
+    )
+    Write-Output "Requested file: $FileName"
+}
+
+Show-FileName -FileName "class notes.txt"
+```
+
+Named parameters make calls easier to read and reduce confusion about argument order. PowerShell also supports positional arguments when the parameter definitions permit them. Prefer named arguments in teaching examples and scripts where clarity matters.
+
+PowerShell's pipeline can pass objects from one command to another. In a `ForEach-Object` script block, `$_` (also available as `$PSItem`) represents the current pipeline object:
+
+```powershell
+"red", "blue", "green" | ForEach-Object {
+    Write-Output "Processing: $_"
+}
+```
+
+That current-item variable is meaningful within the pipeline script block. Do not confuse it with a named variable you created to hold a value for later use.
+
+### Local, script, and global scope
+
+PowerShell has a scope hierarchy. A function normally runs in a child scope: it can read variables from parent scopes, but assignments it makes are local to its own scope unless you explicitly target another scope. A variable created at the prompt is in the global scope of that session. A script has a script scope, and `$script:Name` explicitly refers to a variable in the current script scope. `$global:Name` explicitly refers to the session's global scope.
+
+```powershell
+$global:Status = "ready"
+
+function Test-Status {
+    $message = "checking"
+    $global:Status = "complete"
+    Write-Output "${message}: $global:Status"
+}
+
+Test-Status
+Write-Output "Outside function: $Status"
+# $message was local to the function and is not available here
+```
+
+Avoid using `$global:` as a shortcut for sharing every value. Global variables create hidden dependencies between unrelated commands and make scripts harder to test. Pass values into functions through parameters and return results through output when possible.
+
+```admonish tip title="Prefer explicit inputs and outputs"
+A function is easier to reuse when its required values arrive through parameters and its results are returned through output. Use script or global scope only when shared state is an intentional part of the design.
+```
+
+A loop does not automatically create an independent scope for each iteration. A variable assigned in a loop generally remains available in the surrounding scope after the loop:
+
+```powershell
+foreach ($item in "red", "blue", "green") {
+    Write-Output $item
+}
+Write-Output "Last item: $item"
+```
+
+The loop variable contains the last value after the loop completes. If a loop runs zero times, it may not have a newly assigned value; do not assume it contains a valid item.
+
+### Variables used transiently in loops and functions
+
+A loop variable usually represents the current item or current count. It changes as the loop advances. Function parameters represent values supplied for one function call. Local variables hold intermediate work for that call. A function's output can be captured in a variable by the caller:
+
+```powershell
+function Get-Double {
+    param([int]$Number)
+    $temporaryResult = $Number * 2
+    return $temporaryResult
+}
+
+$result = Get-Double -Number 6
+Write-Output "Result: $result"
+```
+
+The caller passes the number 6 into the function. The function calculates a local intermediate value and returns it. The caller stores the returned value in `$result`. This is clearer and more reusable than having the function silently change a global variable.
+
+### Try it
+
+```powershell
+$greeting = "Hello"
+$env:CLASS_NAME = "Shell practice"
+
+function Show-Greeting {
+    param([string]$Person)
+    $localMessage = "$greeting, $Person!"
+    Write-Output $localMessage
+}
+
+Show-Greeting -Person "Taylor"
+Write-Output "Child process environment: $env:CLASS_NAME"
+
+foreach ($number in 1, 2, 3) {
+    $doubled = $number * 2
+    Write-Output "$number doubled is $doubled"
+}
+Write-Output "After the loop, number is $number"
+```
+
+### Expected behavior
+
+The function receives `Taylor` as a named parameter and prints the greeting. The environment variable is available to child processes. The loop prints each doubled value. After the loop, `$number` contains the last item.
+
+### Common mistakes and cautions
+
+- Confusing `$Name` (a PowerShell variable) with `$env:NAME` (an environment variable).
+- Expecting a child process to read ordinary PowerShell variables.
+- Assuming a child process can modify the parent shell's variables or environment.
+- Using double quotes when literal text is required, or single quotes when variable expansion is intended.
+- Relying on global variables instead of declaring function parameters.
+- Assuming variables assigned inside a function automatically overwrite variables in the parent scope.
+- Using `$global:` to share state when a parameter and return value would be clearer.
+- Assuming loop variables disappear after the loop or are valid when the loop never ran.
+- Treating `$_` as a permanent variable instead of the current pipeline item.
+
+### Activities
+
+1. Create a variable and print it inside a double-quoted string and a single-quoted string. Explain the difference.
+2. Write a function that accepts a filename with a named parameter and prints it.
+3. Create a PowerShell variable and an environment variable. Explain which one a child process inherits.
+4. Write a function with a local intermediate variable and return its result to the caller.
+5. Run a `foreach` loop and inspect its loop variable afterward.
+6. Explain why parameters and returned values are usually easier to maintain than shared global variables.
+
+### Accessibility practice
+
+Read `$env:CLASS_NAME` as “environment variable CLASS_NAME” and `$script:Count` as “script-scope variable Count.” When tracing a function call, identify each named parameter, local intermediate value, and returned result. When reading a pipeline example, identify what `$_` refers to at that exact point.
+
+
+## Lesson 9: Integrated practice project
 
 ### Goal
 
@@ -320,6 +524,8 @@ Explain each command in the sequence. Identify which paths are relative, what th
 - [ ] I can read an error message and inspect a native program's exit code.
 - [ ] I can interrupt a foreground process with Ctrl+C.
 - [ ] I can find command help and complete the final practice project.
+- [ ] I can assign variables, pass arguments or parameters, and explain local, global, and environment-variable scope.
+- [ ] I can explain how loop and function variables are created, updated, and retained.
 
 ## Further reference
 

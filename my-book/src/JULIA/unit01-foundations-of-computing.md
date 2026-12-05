@@ -1,5 +1,14 @@
 # Unit 1: Foundations of Computing
 
+```admonish warning title="Syntax transfer warning — JULIA"
+Julia closes blocks with `end`; `elseif` is one word. Use `&&`/`||` for scalar logic. Arrays are 1-indexed.
+
+**Lesson-specific checkpoint:** Foundations: distinguish declaration, initialization, assignment, and comparison; similar-looking operators are not portable.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit covers computer science, hardware/software, algorithms, first program, variables, primitive types. Follow the same problem progression as Python so that the main comparison is language syntax and semantics. Use the worked examples as starting points, then complete the activities independently.

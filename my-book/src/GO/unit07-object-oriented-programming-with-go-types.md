@@ -1,5 +1,14 @@
 # Unit 7: Object-Oriented Programming with Go Types
 
+```admonish warning title="Syntax transfer warning — GO"
+Go requires braces on the control line. `:=` declares; `=` assigns. Use `else if`, `&&`, `||`, and `!`; omit parentheses around `if` conditions.
+
+**Lesson-specific checkpoint:** Types and objects: verify class/struct syntax, constructors, member access, visibility, and receiver conventions.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 This unit develops object-oriented programming with go types using Go's types, packages, and standard-library conventions. Prerequisites: the previous units and a working Go module. Use shared canonical course datasets and test boundary conditions, error paths, and accessible interaction.
 

@@ -1,5 +1,14 @@
 # Unit 5: Input and Iteration
 
+```admonish warning title="Syntax transfer warning — C"
+C uses braces and semicolons. Assignment is `=`, comparison is `==`; logical operators are `&&` and `||`, not Python's `and`/`or`. Use `else if`, not `elif`.
+
+**Lesson-specific checkpoint:** Input and iteration: distinguish reading text from parsing numbers, and check inclusive versus exclusive range boundaries.
+
+When an example fails, identify the language first. Then check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Build robust input loops, validate parsed values, and control repetition with while, break, continue, and explicit state. Practice the same score and menu contexts while accounting for C's input and conversion APIs.

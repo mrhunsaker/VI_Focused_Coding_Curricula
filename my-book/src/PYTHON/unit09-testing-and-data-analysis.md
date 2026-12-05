@@ -1,5 +1,14 @@
 # Unit 9: Testing and Data Analysis
 
+```admonish warning title="Syntax transfer warning — PYTHON"
+Python uses a colon and indentation for blocks. Logical operators are `and`/`or`/`not`; `&&`/`||`/`!` are syntax errors. Use `elif`, not `else if`.
+
+**Lesson-specific checkpoint:** Testing: confirm assertion names, discovery conventions, annotations, and runner commands.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit introduces testing code for correctness and explores basic text-based data analysis.

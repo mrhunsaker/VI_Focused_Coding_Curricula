@@ -1,5 +1,14 @@
 # Unit 6: Functions
 
+```admonish warning title="Syntax transfer warning — C"
+C uses braces and semicolons. Assignment is `=`, comparison is `==`; logical operators are `&&` and `||`, not Python's `and`/`or`. Use `else if`, not `elif`.
+
+**Lesson-specific checkpoint:** Functions: check parameter and return-type placement, parentheses, and whether explicit `return` is required.
+
+When an example fails, identify the language first. Then check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Decompose programs into functions with clear parameter, return, array-count, and pointer contracts. Understand pass-by-value, scope, and the additional responsibilities of variadic interfaces.

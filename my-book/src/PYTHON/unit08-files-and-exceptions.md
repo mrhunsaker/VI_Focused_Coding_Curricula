@@ -1,5 +1,14 @@
 # Unit 8: Files and Exceptions
 
+```admonish warning title="Syntax transfer warning — PYTHON"
+Python uses a colon and indentation for blocks. Logical operators are `and`/`or`/`not`; `&&`/`||`/`!` are syntax errors. Use `elif`, not `else if`.
+
+**Lesson-specific checkpoint:** Files and errors: check path escaping, modes, resource closing, and exception/result handling.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 This unit covers interacting with text files for reading and writing data, handling common errors gracefully using exceptions, and storing data using JSON.

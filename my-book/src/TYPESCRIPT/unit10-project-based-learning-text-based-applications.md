@@ -1,5 +1,14 @@
 # Unit 10: Project-Based Learning — Text-Based Applications
 
+```admonish warning title="Syntax transfer warning — TYPESCRIPT"
+TypeScript uses JavaScript runtime syntax: braces, `&&`/`||`/`!`, and `===`. Type annotations use `:`; assignment uses `=`. Types are erased at runtime.
+
+**Lesson-specific checkpoint:** Project work: verify imports, package names, entry points, and build commands before reusing snippets.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 
 Design, build, and refine equivalent command-line projects. The TypeScript adaptation preserves the shared Python curriculum's learning objectives, datasets, expected results, and assessment criteria while teaching TypeScript's compile-time type system and JavaScript runtime behavior.

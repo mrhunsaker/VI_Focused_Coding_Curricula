@@ -1,5 +1,14 @@
 # Unit 7: Classes and Object-Oriented Programming
 
+```admonish warning title="Syntax transfer warning — JAVASCRIPT"
+JavaScript uses `{}` blocks and `&&`/`||`/`!`, not Python's logical words. `=` assigns; `===` is strict equality. Use `let`/`const`.
+
+**Lesson-specific checkpoint:** Types and objects: verify class/struct syntax, constructors, member access, visibility, and receiver conventions.
+
+When an example fails, identify the language first. Check the keyword, operator, delimiter, capitalization, and block rule before changing punctuation. A familiar token may be valid in both languages but mean something different.
+```
+
+
 ## Overview
 This unit uses the same student and inventory domains as the Python course. JavaScript classes use prototypes under the hood; private fields begin with `#`. Composition is often preferable to inheritance when one object contains another.
 

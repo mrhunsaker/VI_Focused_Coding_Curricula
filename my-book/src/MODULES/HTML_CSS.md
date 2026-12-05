@@ -1,5 +1,12 @@
 # HTML and CSS: Structure and Presentation for the Web
 
+```admonish warning title="Syntax boundary warning — HTML/CSS"
+HTML and CSS are different syntaxes: HTML uses angle-bracketed elements and attributes; CSS uses selector blocks with `{ property: value; }`. HTML attributes do not use CSS declaration syntax, and CSS declarations do not use HTML tags. JavaScript embedded in HTML has its own syntax and quoting rules.
+
+If a copied example fails, first identify which parser owns the text: Markdown, shell, SQL, regex, HTML, CSS, or the embedded programming language. Then consult that syntax's own rules instead of changing punctuation by trial and error.
+```
+
+
 ## Purpose
 
 This introductory module explains how web documents are structured with HTML and presented with CSS. It is designed for learners who already understand basic files, folders, and text editing. It does not assume prior web-development experience.
