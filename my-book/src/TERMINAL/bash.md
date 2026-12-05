@@ -269,7 +269,159 @@ command -v python3
 3. Intentionally enter a misspelled harmless command and read the diagnostic.
 4. Start a long-running command such as `sleep 60`, then stop it with Ctrl+C.
 
-## Lesson 8: Integrated practice project
+## Lesson 8: Variables, arguments, and scope in Bash
+
+### Learning objectives
+
+- Create and expand shell variables safely.
+- Pass values to commands and functions through arguments.
+- Distinguish shell variables from exported environment variables.
+- Explain local and global variable scope and how variables behave inside loops and functions.
+- Avoid relying on accidental state changes between commands.
+
+### Concepts: a variable is a named value
+
+A variable gives a value a name so a command or script can reuse it. In Bash, assignment has no spaces around the equals sign, and expansion uses a dollar sign:
+
+```bash
+student="Avery"
+printf 'Hello, %s\\n' "$student"
+```
+
+Quote variable expansions in most cases: `"$student"` preserves the value as one argument, including spaces and wildcard characters. Unquoted `$student` can undergo word splitting and filename expansion. Use `"${student}"` when braces make the variable boundary clearer, especially next to other text.
+
+A variable is not automatically a setting that every program can see. Bash has **shell variables** in the current shell. An **environment variable** is exported so that child processes started by the shell can inherit it:
+
+```bash
+course="Terminal basics"
+export COURSE_LEVEL="beginner"
+
+python3 -c 'import os; print(os.getenv("COURSE_LEVEL"))'
+```
+
+The child process can read the exported environment variable, but it cannot directly change the parent Bash shell's variables. A child process cannot normally update its parent's environment. Use environment variables for configuration that a launched program needs; use ordinary shell variables for values used by the current shell or script.
+
+You can also give a variable a temporary value for one command:
+
+```bash
+MODE="practice" python3 -c 'import os; print(os.getenv("MODE"))'
+printf 'MODE after command: %s\\n' "${MODE-unset}"
+```
+
+The assignment preceding a command supplies an environment value for that command's process. It does not permanently set the variable in the interactive shell.
+
+### Passing values to commands and functions
+
+A command receives arguments after its name. In a Bash script or function, positional parameters refer to those arguments: `$1` is the first, `$2` the second, and `"$@"` represents all arguments as separate values.
+
+```bash
+describe_file() {
+    local file_name="$1"
+    printf 'Requested file: %s\\n' "$file_name"
+}
+
+describe_file "class notes.txt"
+```
+
+The quoted argument is passed as one value even though it contains a space. Prefer named local variables inside a function rather than repeatedly using positional parameters throughout a long function.
+
+### Local and global scope
+
+At the top level of a Bash script or interactive shell, variables are available in that shell context. A variable created inside a function without `local` can modify a variable in the surrounding shell. Declare function implementation details with `local`:
+
+```bash
+status="ready"
+
+check_status() {
+    local message="checking"
+    status="complete"
+    printf '%s: %s\\n' "$message" "$status"
+}
+
+check_status
+printf 'Outside function: %s\\n' "$status"
+# message is not available here as a local variable
+```
+
+In Bash, `local` variables are scoped to the function invocation. Bash uses dynamic scoping for local variables: a function called by another function can see the caller's local variable if it refers to the same name and no nearer local variable shadows it. Avoid depending on that subtle behavior; pass values explicitly as arguments instead.
+
+A loop does **not** create a separate variable scope in Bash. A loop variable commonly remains set to its final value after the loop finishes:
+
+```bash
+for item in red blue green; do
+    printf '%s\\n' "$item"
+done
+printf 'Last item: %s\\n' "$item"
+```
+
+A pipeline or command substitution may run in a subshell depending on context. Changes made only in that subshell do not update the parent shell. This is a frequent source of surprises when trying to set a variable inside a piped loop.
+
+### Variables used transiently in loops
+
+A loop often uses a temporary variable to represent the current item. The variable is reassigned on each iteration; it is not a separate copy of the whole collection.
+
+```bash
+names=("Avery" "Jordan Lee" "Morgan")
+for name in "${names[@]}"; do
+    printf 'Processing: %s\\n' "$name"
+done
+```
+
+Use a descriptive name such as `name`, `record`, or `file_path`. Avoid changing a global variable from inside a loop unless that is the intended result. If you only need a per-iteration calculation, keep it local to the loop's purpose and do not rely on its value afterward.
+
+### Try it
+
+Run this as a Bash script or paste it into a Bash shell:
+
+```bash
+greeting="Hello"
+export CLASS_NAME="Shell practice"
+
+show_greeting() {
+    local person="$1"
+    printf '%s, %s!\\n' "$greeting" "$person"
+}
+
+show_greeting "Taylor"
+printf 'Child process sees: %s\\n' "$CLASS_NAME"
+
+for number in 1 2 3; do
+    doubled=$((number * 2))
+    printf '%s doubled is %s\\n' "$number" "$doubled"
+done
+printf 'After the loop, number is %s\\n' "$number"
+```
+
+### Expected behavior
+
+The function receives `Taylor` as its first argument and prints the greeting. The exported variable is available to child processes. The loop calculates and prints each doubled value. In Bash, `number` remains set to the last iterated value after the loop.
+
+### Common mistakes and cautions
+
+- Writing `name = "Avery"` with spaces: Bash interprets this as a command and its arguments, not an assignment.
+- Expanding a variable without quotes when its value may contain spaces or wildcard characters.
+- Assuming an ordinary shell variable is automatically inherited by child programs; use `export` when that is intended.
+- Expecting a child process to change the parent shell's variables.
+- Forgetting `local` inside functions and accidentally overwriting a variable in the surrounding scope.
+- Assuming a loop creates a new scope; Bash loop variables can remain set afterward.
+- Assuming a variable modified inside a pipeline loop will always be changed in the parent shell; subshell behavior can prevent this.
+- Using global variables as hidden inputs to functions. Pass required values as arguments to make dependencies explicit.
+
+### Activities
+
+1. Create a variable containing your preferred display name and print it with `printf`.
+2. Pass a filename containing spaces to a function. Print the first argument and explain why quoting matters.
+3. Create one ordinary shell variable and one exported variable. Start a child process that prints the exported value; compare what it can see.
+4. Write a function with a `local` variable and demonstrate that the local name is not available after the function returns.
+5. Run a loop over three values and inspect the loop variable after it ends.
+6. Explain why a function that depends on a global variable is harder to reuse and test than one that receives the value as an argument.
+
+### Accessibility practice
+
+Read each assignment as “set variable name to value,” and each expansion as “the current value of variable name.” When tracing a function, state which arguments are passed in and which variables are local to that function call. When tracing a loop, announce the current item on each iteration and identify whether a value persists after the loop.
+
+
+## Lesson 9: Integrated practice project
 
 ### Goal
 
@@ -324,6 +476,8 @@ Explain each command in the sequence. Identify which paths are relative, what th
 - [ ] I can read an error message and inspect an exit status.
 - [ ] I can interrupt a foreground process with Ctrl+C.
 - [ ] I can find command help and complete the final practice project.
+- [ ] I can assign variables, pass arguments or parameters, and explain local, global, and environment-variable scope.
+- [ ] I can explain how loop and function variables are created, updated, and retained.
 
 ## Further reference
 
