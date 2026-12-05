@@ -1,3 +1,12 @@
+## 2026-12-05 — README badge repair and documentation alignment
+
+- Replaced the manually encoded license badge with the repository's Shields.io GitHub license endpoint, removed the release badge because no GitHub Release is currently published, and removed the top-language badge because GitHub classifies the repository as HTML rather than identifying a meaningful curriculum language.
+- Corrected the contributors badge URL to use Shields.io's `github/contributors/{owner}/{repo}` endpoint; the previous URL incorrectly appended GitHub's web-page path suffix to the badge endpoint.
+- Kept the mdBook documentation, last-commit, pull-request guidance, and GitHub Actions workflow badges. The last-commit badge explicitly tracks `main`.
+- Corrected local build instructions to run from `my-book/`, install the required `mdbook-admonish` preprocessor with Cargo, and open the configured `my-book/docs/index.html` output.
+- Updated the textbook overview to explain lesson-level syntax-transfer warnings, the shared execution-model and maintainability material, Bash/PowerShell variable and scope guidance, and the expanded glossary for all 13 language tracks and both shell tracks.
+- Validation: confirmed the repository license metadata is CC0-1.0, GitHub identifies HTML as the repository's top language, and the corrected contributors endpoint follows Shields.io's documented path format. Full mdBook and live badge rendering checks remain dependent on the GitHub Actions build and a browser check.
+
 ## 2026-11-08 — Foundations lesson on self-documenting code
 
 - Added Lesson P.7, **Self-Documenting Code, Naming, Types, and Comments**, to the Computing Foundations Primer.
