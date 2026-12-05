@@ -1,3 +1,11 @@
+## 2026-12-05 — Citation metadata and citation guidance
+
+- Added root-level `CITATION.cff` with the textbook title, author, resource type, abstract, keywords, CC0-1.0 license, repository and publication URLs, and preferred citation metadata for GitHub's citation interface.
+- Added `CITATION.md` with resource metadata and ready-to-use APA 7, MLA 9, Chicago author-date, and BibTeX citations.
+- Documented how to cite the living textbook, identify a specific lesson, and pin a citation to a release tag or full commit SHA for reproducibility.
+- Clarified that no DOI is currently assigned and that third-party materials may have separate attribution or licensing terms.
+- Linked both citation files from the root README.
+
 ## 2026-12-05 — README badge repair and documentation alignment
 
 - Replaced the manually encoded license badge with the repository's Shields.io GitHub license endpoint, retained the valid release badge (the repository publishes a GitHub Release), and removed the top-language badge because GitHub classifies the repository as HTML rather than identifying a meaningful curriculum language.
