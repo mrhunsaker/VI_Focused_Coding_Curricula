@@ -1,5 +1,12 @@
 # Unit P: Computing Foundations Primer (Complete Before Any Language Track)
 
+```admonish warning title="Syntax boundary warning — FOUNDATIONS"
+Foundation syntax is conceptual rather than executable. Do not treat pseudocode, mathematical notation, shell commands, and a programming language as interchangeable. Before copying an example into an editor, identify its language and translate assignment, comparison, block structure, and input/output syntax.
+
+If a copied example fails, first identify which parser owns the text: Markdown, shell, SQL, regex, HTML, CSS, or the embedded programming language. Then consult that syntax's own rules instead of changing punctuation by trial and error.
+```
+
+
 ## Overview
 
 **Compatibility:** This unit is language-neutral. It contains no code that you must run. Where code-like text appears, it is *pseudocode*: plain, structured English that every language track in this course later turns into real syntax.
