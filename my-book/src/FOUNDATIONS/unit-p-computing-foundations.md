@@ -904,6 +904,10 @@ A loop inside another loop is a **nested loop**. A third loop inside that one ad
 
 If an outer loop processes 1,000 records and an inner loop scans another 1,000 records for each one, the inner work may run about one million times. If a third loop also scales to 1,000 items, the work can approach one billion operations. This illustrates quadratic growth, O(n²), versus cubic growth, O(n³).
 
+```admonish warning title="Estimate nested-loop work before scaling up"
+If each nested loop visits all n items, two levels can produce roughly n² iterations and three can produce roughly n³. This is a growth-rate estimate, not an exact runtime prediction; real cost also depends on the work inside each iteration, data size, and implementation. Test with representative input sizes before assuming an algorithm will scale.
+```
+
 Before adding another loop, ask:
 1. Must every item be examined, or can a dictionary, map, set, index, or database query answer the question?
 2. Can the data be sorted once and processed in a single pass?
@@ -954,6 +958,10 @@ This is a good fit because the number of attempts depends on the user's response
 
 **Every loop needs a termination argument.** Before running it, identify what makes the loop stop. For a `for` loop, identify the finite range or collection. For a `while` loop, identify the condition and the state change or external event that can make that condition false. If you cannot explain how the loop terminates, do not assume it will.
 
+```admonish warning title="A while loop can run forever"
+A condition that never becomes false can create an infinite loop. Check the initial condition, the update on every path through the body, and any external wait for a timeout or cancellation path. Test zero-iteration and boundary cases as well as the normal case.
+```
+
 **Diagram: control flow for each loop form.** The diagram compares the repeated steps. Its alternative text summarizes both paths: a `for` loop obtains the next item and advances through a finite sequence; a `while` loop checks a condition, runs the body only when true, and depends on an update that eventually makes the condition false. A false test exits either loop.
 
 ![Accessible flow diagram comparing for and while loops: the for path gets the next item, checks whether more items exist, runs the body, and advances automatically; the while path sets initial state, tests a condition, runs the body, updates state, and repeats. A false test exits both loops.](../images/for-vs-while-flow.svg)
@@ -975,6 +983,10 @@ This is a good fit because the number of attempts depends on the user's response
 
 Use recursion when it clarifies the problem and the language/runtime supports the expected depth. For straightforward repetition over a sequence, a loop is often easier to trace and uses less call-stack space. Do not use recursion merely because it seems more advanced.
 
+```admonish warning title="Every recursive path must make progress"
+A recursive function needs a reachable base case and must move toward it on every recursive path. Deep recursion can exhaust the call stack even when termination is correct. Check the language's recursion limits and prefer an iterative approach when expected depth is large or unbounded.
+```
+
 ~~~text
 # Pseudocode: repeated scanning can be expensive
 for each student in students:
@@ -995,6 +1007,10 @@ The second approach may reduce repeated searching. The appropriate data structur
 **Logging** records diagnostic information about what happened. Logs help developers and operators investigate failures and identify patterns. Logging does not recover from an error, make invalid input valid, or tell the caller what happened.
 
 These practices complement each other. Choose an approach based on whether the condition is expected, recoverable, or exceptional.
+
+```admonish warning title="Do not log an error and continue with invalid state"
+Logging records what happened; it does not make an operation succeed. If required data could not be read, stop that operation or use a documented recovery path. Catch an error only where the program can recover, add useful context, translate it, or terminate safely.
+```
 
 - **Validate expected input at the boundary.** If a user must enter a whole number from 0 to 100, validate it and explain how to correct it. Do not use exceptions as the normal control flow for every expected validation outcome.
 - **Use the language's normal error mechanism.** Some languages and APIs return error values or result types; others use exceptions for exceptional failures. Follow established conventions. Go commonly checks returned errors; Rust uses Result and Option; Java, C#, Python, JavaScript, Kotlin, and Swift use exceptions in many APIs.
