@@ -47,19 +47,19 @@ The textbook is organized into three complementary kinds of learning material:
 
 | Language | Primary usage and domain | Representative software, platforms, or projects associated with it |
 | --- | --- | --- |
-| [Python](PYTHON/PYTHON_README.md) | Automation, scripting, web services, scientific computing, data analysis, and machine learning | Django and Flask services; scientific and data ecosystems such as NumPy, pandas, and PyTorch; automation tools |
-| [JavaScript](JAVASCRIPT/JAVASCRIPT_README.md) | Browser-based interaction, web applications, server-side JavaScript, and developer tooling | Node.js, React-based applications, browser applications, and tools such as ESLint |
-| [TypeScript](TYPESCRIPT/TYPESCRIPT_README.md) | Statically checked application development across large JavaScript codebases, web front ends, and server applications | Visual Studio Code, Angular applications, and TypeScript-based Node.js services |
-| [Java](JAVA/JAVA_README.md) | Enterprise services, large application systems, backend platforms, and Android ecosystem development | Minecraft: Java Edition, Elasticsearch, and many Spring-based enterprise services |
-| [Kotlin](KOTLIN/KOTLIN_README.md) | Android application development, JVM services, and multiplatform application development | Android applications, Gradle build tooling, and Kotlin-based server services |
-| [C](C/c_README.md) | Operating systems, embedded systems, systems interfaces, and performance-sensitive libraries | Linux kernel components, CPython implementation components, and embedded firmware |
-| [C++](CPP/cpp_README.md) | Game engines, graphics, browsers, desktop software, and performance-intensive systems | Unreal Engine, Chromium components, and major desktop or graphics applications |
-| [C#](CSHARP/csharp_README.md) | .NET business applications, cloud services, desktop software, and game development | Unity projects, ASP.NET Core services, and .NET desktop applications |
-| [Julia](JULIA/julia_README.md) | Numerical computing, scientific simulation, optimization, and technical research | Julia scientific-computing packages and SciML ecosystem projects |
-| [Swift](SWIFT/swift_README.md) | Apple-platform applications and systems programming | iOS, iPadOS, macOS, watchOS, and tvOS applications |
-| [Rust](RUST/rust_README.md) | Systems software, command-line tools, infrastructure, and performance-sensitive services | ripgrep, parts of Firefox, and infrastructure tooling |
-| [Go](GO/GO_README.md) | Cloud infrastructure, network services, command-line tools, and concurrent backend systems | Docker, Kubernetes, and Prometheus |
-| [Lua](LUA/LUA_README.md) | Embedded scripting, game logic, configuration, and extensible applications | Roblox experiences, Neovim configuration, and applications embedding Lua |
+| [Python](my-book/src/PYTHON/PYTHON_README.md) | Automation, scripting, web services, scientific computing, data analysis, and machine learning | Django and Flask services; scientific and data ecosystems such as NumPy, pandas, and PyTorch; automation tools |
+| [JavaScript](my-book/src/JAVASCRIPT/JAVASCRIPT_README.md) | Browser-based interaction, web applications, server-side JavaScript, and developer tooling | Node.js, React-based applications, browser applications, and tools such as ESLint |
+| [TypeScript](my-book/src/TYPESCRIPT/TYPESCRIPT_README.md) | Statically checked application development across large JavaScript codebases, web front ends, and server applications | Visual Studio Code, Angular applications, and TypeScript-based Node.js services |
+| [Java](my-book/src/JAVA/JAVA_README.md) | Enterprise services, large application systems, backend platforms, and Android ecosystem development | Minecraft: Java Edition, Elasticsearch, and many Spring-based enterprise services |
+| [Kotlin](my-book/src/KOTLIN/KOTLIN_README.md) | Android application development, JVM services, and multiplatform application development | Android applications, Gradle build tooling, and Kotlin-based server services |
+| [C](my-book/src/C/c_README.md) | Operating systems, embedded systems, systems interfaces, and performance-sensitive libraries | Linux kernel components, CPython implementation components, and embedded firmware |
+| [C++](my-book/src/CPP/cpp_README.md) | Game engines, graphics, browsers, desktop software, and performance-intensive systems | Unreal Engine, Chromium components, and major desktop or graphics applications |
+| [C#](my-book/src/CSHARP/csharp_README.md) | .NET business applications, cloud services, desktop software, and game development | Unity projects, ASP.NET Core services, and .NET desktop applications |
+| [Julia](my-book/src/JULIA/julia_README.md) | Numerical computing, scientific simulation, optimization, and technical research | Julia scientific-computing packages and SciML ecosystem projects |
+| [Swift](my-book/src/SWIFT/swift_README.md) | Apple-platform applications and systems programming | iOS, iPadOS, macOS, watchOS, and tvOS applications |
+| [Rust](my-book/src/RUST/rust_README.md) | Systems software, command-line tools, infrastructure, and performance-sensitive services | ripgrep, parts of Firefox, and infrastructure tooling |
+| [Go](my-book/src/GO/GO_README.md) | Cloud infrastructure, network services, command-line tools, and concurrent backend systems | Docker, Kubernetes, and Prometheus |
+| [Lua](my-book/src/LUA/LUA_README.md) | Embedded scripting, game logic, configuration, and extensible applications | Roblox experiences, Neovim configuration, and applications embedding Lua |
 
 These examples illustrate common uses and notable projects; they do not imply that an entire product is written in one language. Production systems routinely combine languages and technologies.
 
@@ -67,30 +67,30 @@ These examples illustrate common uses and notable projects; they do not imply th
 
 | Technology | Primary usage and role | Representative software or platforms |
 | --- | --- | --- |
-| [Git](MODULES/GIT.md) | Distributed version control: commits, branches, merges, remotes, and pull-request collaboration | Git, GitHub, GitLab, and the GitHub CLI (`gh`) |
-| [HTML and CSS](MODULES/HTML_CSS.md) | HTML structures web content; CSS controls presentation, layout, and responsive styling. They are foundational web technologies rather than general-purpose programming languages. | Websites, web applications, browser interfaces, and design systems |
-| [Markdown](MODULES/MARKDOWN.md) | Lightweight plain-text markup for documentation, README files, and technical notes | GitHub documentation, static site generators, and Pandoc |
-| [R](MODULES/R.md) | Statistical analysis, data visualization, research computing, and reproducible reports | RStudio/Posit, the tidyverse, and Bioconductor |
-| [Regular expressions](MODULES/REGEX.md) | Pattern-based finding, extracting, validating, and replacing of text | `grep`, `sed`, ripgrep, and regex support in every mainstream language |
-| [SQL](MODULES/SQL.md) | Declarative querying, defining, and managing relational data | PostgreSQL, SQLite, MySQL, SQL Server, and applications backed by relational databases |
-| [Structured data formats](MODULES/STRUCTURED_DATA.md) | JSON for data interchange, YAML for configuration, and TOML for application settings | APIs, GitHub Actions, Kubernetes, `pyproject.toml`, and `Cargo.toml` |
-| [Web accessibility](MODULES/WEB_ACCESSIBILITY.md) | Building websites and applications usable with screen readers, keyboard-only interaction, and other access technologies | WCAG, ARIA, NVDA, VoiceOver, JAWS, and axe DevTools |
+| [Git](my-book/src/MODULES/GIT.md) | Distributed version control: commits, branches, merges, remotes, and pull-request collaboration | Git, GitHub, GitLab, and the GitHub CLI (`gh`) |
+| [HTML and CSS](my-book/src/MODULES/HTML_CSS.md) | HTML structures web content; CSS controls presentation, layout, and responsive styling. They are foundational web technologies rather than general-purpose programming languages. | Websites, web applications, browser interfaces, and design systems |
+| [Markdown](my-book/src/MODULES/MARKDOWN.md) | Lightweight plain-text markup for documentation, README files, and technical notes | GitHub documentation, static site generators, and Pandoc |
+| [R](my-book/src/MODULES/R.md) | Statistical analysis, data visualization, research computing, and reproducible reports | RStudio/Posit, the tidyverse, and Bioconductor |
+| [Regular expressions](my-book/src/MODULES/REGEX.md) | Pattern-based finding, extracting, validating, and replacing of text | `grep`, `sed`, ripgrep, and regex support in every mainstream language |
+| [SQL](my-book/src/MODULES/SQL.md) | Declarative querying, defining, and managing relational data | PostgreSQL, SQLite, MySQL, SQL Server, and applications backed by relational databases |
+| [Structured data formats](my-book/src/MODULES/STRUCTURED_DATA.md) | JSON for data interchange, YAML for configuration, and TOML for application settings | APIs, GitHub Actions, Kubernetes, `pyproject.toml`, and `Cargo.toml` |
+| [Web accessibility](my-book/src/MODULES/WEB_ACCESSIBILITY.md) | Building websites and applications usable with screen readers, keyboard-only interaction, and other access technologies | WCAG, ARIA, NVDA, VoiceOver, JAWS, and axe DevTools |
 
 ### Terminal and shared development foundations
 
 | Material | Role |
 | --- | --- |
-| [Computing foundations](FOUNDATIONS/FOUNDATIONS_README.md) | Concepts and vocabulary that apply across languages and tools |
-| [Bash track](TERMINAL/bash.md) | Shell commands and scripting workflows commonly used on macOS and Linux |
-| [PowerShell track](TERMINAL/powershell.md) | Cross-platform and Windows administration and development workflows |
-| [IDE and editor guide](DEVELOPMENT/IDE_SETUP.md) | VS Code and Theia workflows, plus professional IDE and data-platform context |
-| [Environment isolation guide](DEVELOPMENT/ENVIRONMENT_ISOLATION.md) | Project dependencies, reproducibility, development containers, Docker, and Podman |
+| [Computing foundations](my-book/src/FOUNDATIONS/FOUNDATIONS_README.md) | Concepts and vocabulary that apply across languages and tools |
+| [Bash track](my-book/src/TERMINAL/bash.md) | Shell commands and scripting workflows commonly used on macOS and Linux |
+| [PowerShell track](my-book/src/TERMINAL/powershell.md) | Cross-platform and Windows administration and development workflows |
+| [IDE and editor guide](my-book/src/DEVELOPMENT/IDE_SETUP.md) | VS Code and Theia workflows, plus professional IDE and data-platform context |
+| [Environment isolation guide](my-book/src/DEVELOPMENT/ENVIRONMENT_ISOLATION.md) | Project dependencies, reproducibility, development containers, Docker, and Podman |
 
 Bash and PowerShell are shell languages used to operate systems and automate workflows. They are taught as shared prerequisites because learners need to navigate projects, run tools, inspect files, and interpret command output across the language curricula.
 
 ## How to use the curriculum
 
-Start with the [curriculum overview](OVERALL_README.md), complete the [terminal prerequisite](TERMINAL/TERMINAL_README.md), and review the computing foundations. Then select a language or focused module according to the work you want to understand. The curricula are not a ranking and are not intended to be completed all at once. A learner should select a relevant path, build a solid working understanding, and then compare concepts across other languages as useful.
+Start with the [curriculum overview](my-book/src/OVERALL_README.md), complete the [terminal prerequisite](my-book/src/TERMINAL/TERMINAL_README.md), and review the computing foundations. Then select a language or focused module according to the work you want to understand. The curricula are not a ranking and are not intended to be completed all at once. A learner should select a relevant path, build a solid working understanding, and then compare concepts across other languages as useful.
 
 Examples of choosing by intended use:
 
@@ -108,7 +108,7 @@ These are orientation points, not exclusive boundaries. Language selection shoul
 
 ## Student reference tools
 
-Each language curriculum includes a topic index mapping terms, APIs, setup tasks, and concepts to the lessons where they are taught. Language lessons also include syntax-transfer admonitions that identify common cross-language misunderstandings for the topic being studied. The Computing Foundations Primer covers execution models, programming paradigms, algorithmic complexity, loop selection, recursion, and maintainable error handling. The Bash and PowerShell tracks include variable expansion, argument passing, environment-variable inheritance, and scope. Each language and focused-module introduction also provides a curated bibliography of introductory books, with notes on edition, prerequisites, and version differences where relevant. The shared [Programming Code Glossary](backmatter/GLOSSARY.md) defines common and language-specific terminology across all 13 language tracks and both shell tracks. The [mdBook table of contents](SUMMARY.md) is the authoritative navigation for the published textbook.
+Each language curriculum includes a topic index mapping terms, APIs, setup tasks, and concepts to the lessons where they are taught. Language lessons also include syntax-transfer admonitions that identify common cross-language misunderstandings for the topic being studied. The Computing Foundations Primer covers execution models, programming paradigms, algorithmic complexity, loop selection, recursion, and maintainable error handling. The Bash and PowerShell tracks include variable expansion, argument passing, environment-variable inheritance, and scope. Each language and focused-module introduction also provides a curated bibliography of introductory books, with notes on edition, prerequisites, and version differences where relevant. The shared [Programming Code Glossary](my-book/src/backmatter/GLOSSARY.md) defines common and language-specific terminology across all 13 language tracks and both shell tracks. The [mdBook table of contents](my-book/src/SUMMARY.md) is the authoritative navigation for the published textbook.
 
 ## Accessibility approach
 
