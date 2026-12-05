@@ -1,5 +1,12 @@
 # Structured Data Formats: JSON, YAML, and TOML
 
+```admonish warning title="Syntax boundary warning — Structured data"
+JSON requires double-quoted property names and string values, forbids trailing commas, and does not allow comments. YAML and TOML have different quoting, indentation, and scalar rules. A JavaScript object literal or Python dictionary may look like JSON but is not necessarily valid JSON.
+
+If a copied example fails, first identify which parser owns the text: Markdown, shell, SQL, regex, HTML, CSS, or the embedded programming language. Then consult that syntax's own rules instead of changing punctuation by trial and error.
+```
+
+
 ## Purpose
 
 Modern software exchanges configuration and data through a small set of text formats: JSON for APIs and data interchange, YAML for infrastructure and pipeline configuration, and TOML for application and tool configuration. None of these is a programming language, but fluency in them is a daily professional requirement. This module introduces the syntax, data model, and appropriate use of each format, and the errors that most commonly occur when writing them.
