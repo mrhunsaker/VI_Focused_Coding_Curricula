@@ -220,7 +220,7 @@ Learners, teachers, developers, and accessibility specialists are invited to con
 - Use [GitHub Issues](https://github.com/mrhunsaker/VI_Focused_Coding_Curricula/issues) to report errors, broken links, unclear explanations, outdated setup instructions, or accessibility barriers.
 - Use [Pull Requests](https://github.com/mrhunsaker/VI_Focused_Coding_Curricula/pulls) to propose corrections and additions.
 
-Read [CONTRIBUTING.md](.../CONTRIBUTING.md), follow [CODE_STYLE.md](.../CODE_STYLE.md), and respect the [Code of Conduct](.../CODE_OF_CONDUCT.md). Record textbook-source changes in [CHANGES.md](.../CHANGES.md).
+Read [CONTRIBUTING.md](../../CONTRIBUTING.md), follow [CODE_STYLE.md](../../CODE_STYLE.md), and respect the [Code of Conduct](../../CODE_OF_CONDUCT.md). Record textbook-source changes in [CHANGES.md](../../CHANGES.md).
 
 ## References and acknowledgments
 
