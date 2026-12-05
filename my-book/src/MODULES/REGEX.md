@@ -1,5 +1,12 @@
 # Regular Expressions
 
+```admonish warning title="Syntax boundary warning — Regular expressions"
+A regular expression is a pattern language embedded inside a host language's string literal. Escaping may happen twice: once in the host string and once in the regex engine. Regex dialects differ, so lookarounds, named groups, backreferences, and character classes are not guaranteed to transfer unchanged between JavaScript, Python, Java, and command-line tools.
+
+If a copied example fails, first identify which parser owns the text: Markdown, shell, SQL, regex, HTML, CSS, or the embedded programming language. Then consult that syntax's own rules instead of changing punctuation by trial and error.
+```
+
+
 ## Purpose
 
 A regular expression (regex) is a compact pattern language for describing sets of text: finding, extracting, validating, and replacing strings that share a structure. Regex is supported in every mainstream language (Python `re`, JavaScript, Java, .NET, Go, Rust), in editors, in command-line tools such as `grep` and `sed`, and in many screen-reader and text-processing workflows. This module introduces the core pattern syntax, the main dialect differences, and the discipline of writing patterns that are readable and testable.
